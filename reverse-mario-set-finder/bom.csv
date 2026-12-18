@@ -1,0 +1,25 @@
+part_num,part_name,color_id,color_name,quantity
+3001,Brick 2 x 4,19,Tan,344
+3001,Brick 2 x 4,4,Red,316
+3001,Brick 2 x 4,1,Blue,255
+3001,Brick 2 x 4,70,Reddish Brown,233
+3002,Brick 2 x 3,19,Tan,56
+3003,Brick 2 x 2,19,Tan,48
+3002,Brick 2 x 3,70,Reddish Brown,40
+3003,Brick 2 x 2,70,Reddish Brown,40
+3003,Brick 2 x 2,1,Blue,39
+3002,Brick 2 x 3,1,Blue,38
+3002,Brick 2 x 3,4,Red,38
+3003,Brick 2 x 2,4,Red,37
+3010,Brick 1 x 4,19,Tan,20
+3010,Brick 1 x 4,1,Blue,14
+3010,Brick 1 x 4,4,Red,14
+3010,Brick 1 x 4,70,Reddish Brown,14
+3001,Brick 2 x 4,0,Black,8
+3002,Brick 2 x 3,0,Black,8
+3003,Brick 2 x 2,0,Black,8
+3001,Brick 2 x 4,14,Yellow,8
+3002,Brick 2 x 3,14,Yellow,8
+3003,Brick 2 x 2,14,Yellow,8
+3010,Brick 1 x 4,0,Black,4
+3010,Brick 1 x 4,14,Yellow,4

@@ -1,0 +1,236 @@
+{
+  "model": "2-Foot 8-Bit Play Brick Mario",
+  "sprite_pixels": {
+    "width": 12,
+    "height": 16
+  },
+  "scale": {
+    "studs_per_pixel_x": 5,
+    "bricks_per_pixel_z": 4,
+    "depth_studs": 4,
+    "width_studs": 60,
+    "height_bricks": 64,
+    "width_mm": 480.0,
+    "depth_mm": 32.0,
+    "height_mm": 614.4,
+    "width_in": 18.9,
+    "depth_in": 1.26,
+    "height_in": 24.19,
+    "height_ft": 2.02
+  },
+  "connectivity": {
+    "ground_plane_used": false,
+    "components": 1,
+    "detached": 0
+  },
+  "total_bricks": 1602,
+  "unique_lots": 24,
+  "totals_by_color": {
+    "Tan": 468,
+    "Red": 405,
+    "Blue": 346,
+    "Reddish Brown": 327,
+    "Black": 28,
+    "Yellow": 28
+  },
+  "totals_by_part": {
+    "3001 (Brick 2 x 4)": 1164,
+    "3002 (Brick 2 x 3)": 188,
+    "3003 (Brick 2 x 2)": 180,
+    "3010 (Brick 1 x 4)": 70
+  },
+  "items": [
+    {
+      "part_num": "3001",
+      "part_name": "Brick 2 x 4",
+      "color_id": 19,
+      "color_name": "Tan",
+      "hex": "#E4CD9E",
+      "quantity": 344
+    },
+    {
+      "part_num": "3001",
+      "part_name": "Brick 2 x 4",
+      "color_id": 4,
+      "color_name": "Red",
+      "hex": "#C91A09",
+      "quantity": 316
+    },
+    {
+      "part_num": "3001",
+      "part_name": "Brick 2 x 4",
+      "color_id": 1,
+      "color_name": "Blue",
+      "hex": "#0055BF",
+      "quantity": 255
+    },
+    {
+      "part_num": "3001",
+      "part_name": "Brick 2 x 4",
+      "color_id": 70,
+      "color_name": "Reddish Brown",
+      "hex": "#582A12",
+      "quantity": 233
+    },
+    {
+      "part_num": "3002",
+      "part_name": "Brick 2 x 3",
+      "color_id": 19,
+      "color_name": "Tan",
+      "hex": "#E4CD9E",
+      "quantity": 56
+    },
+    {
+      "part_num": "3003",
+      "part_name": "Brick 2 x 2",
+      "color_id": 19,
+      "color_name": "Tan",
+      "hex": "#E4CD9E",
+      "quantity": 48
+    },
+    {
+      "part_num": "3002",
+      "part_name": "Brick 2 x 3",
+      "color_id": 70,
+      "color_name": "Reddish Brown",
+      "hex": "#582A12",
+      "quantity": 40
+    },
+    {
+      "part_num": "3003",
+      "part_name": "Brick 2 x 2",
+      "color_id": 70,
+      "color_name": "Reddish Brown",
+      "hex": "#582A12",
+      "quantity": 40
+    },
+    {
+      "part_num": "3003",
+      "part_name": "Brick 2 x 2",
+      "color_id": 1,
+      "color_name": "Blue",
+      "hex": "#0055BF",
+      "quantity": 39
+    },
+    {
+      "part_num": "3002",
+      "part_name": "Brick 2 x 3",
+      "color_id": 1,
+      "color_name": "Blue",
+      "hex": "#0055BF",
+      "quantity": 38
+    },
+    {
+      "part_num": "3002",
+      "part_name": "Brick 2 x 3",
+      "color_id": 4,
+      "color_name": "Red",
+      "hex": "#C91A09",
+      "quantity": 38
+    },
+    {
+      "part_num": "3003",
+      "part_name": "Brick 2 x 2",
+      "color_id": 4,
+      "color_name": "Red",
+      "hex": "#C91A09",
+      "quantity": 37
+    },
+    {
+      "part_num": "3010",
+      "part_name": "Brick 1 x 4",
+      "color_id": 19,
+      "color_name": "Tan",
+      "hex": "#E4CD9E",
+      "quantity": 20
+    },
+    {
+      "part_num": "3010",
+      "part_name": "Brick 1 x 4",
+      "color_id": 1,
+      "color_name": "Blue",
+      "hex": "#0055BF",
+      "quantity": 14
+    },
+    {
+      "part_num": "3010",
+      "part_name": "Brick 1 x 4",
+      "color_id": 4,
+      "color_name": "Red",
+      "hex": "#C91A09",
+      "quantity": 14
+    },
+    {
+      "part_num": "3010",
+      "part_name": "Brick 1 x 4",
+      "color_id": 70,
+      "color_name": "Reddish Brown",
+      "hex": "#582A12",
+      "quantity": 14
+    },
+    {
+      "part_num": "3001",
+      "part_name": "Brick 2 x 4",
+      "color_id": 0,
+      "color_name": "Black",
+      "hex": "#05131D",
+      "quantity": 8
+    },
+    {
+      "part_num": "3002",
+      "part_name": "Brick 2 x 3",
+      "color_id": 0,
+      "color_name": "Black",
+      "hex": "#05131D",
+      "quantity": 8
+    },
+    {
+      "part_num": "3003",
+      "part_name": "Brick 2 x 2",
+      "color_id": 0,
+      "color_name": "Black",
+      "hex": "#05131D",
+      "quantity": 8
+    },
+    {
+      "part_num": "3001",
+      "part_name": "Brick 2 x 4",
+      "color_id": 14,
+      "color_name": "Yellow",
+      "hex": "#F2CD37",
+      "quantity": 8
+    },
+    {
+      "part_num": "3002",
+      "part_name": "Brick 2 x 3",
+      "color_id": 14,
+      "color_name": "Yellow",
+      "hex": "#F2CD37",
+      "quantity": 8
+    },
+    {
+      "part_num": "3003",
+      "part_name": "Brick 2 x 2",
+      "color_id": 14,
+      "color_name": "Yellow",
+      "hex": "#F2CD37",
+      "quantity": 8
+    },
+    {
+      "part_num": "3010",
+      "part_name": "Brick 1 x 4",
+      "color_id": 0,
+      "color_name": "Black",
+      "hex": "#05131D",
+      "quantity": 4
+    },
+    {
+      "part_num": "3010",
+      "part_name": "Brick 1 x 4",
+      "color_id": 14,
+      "color_name": "Yellow",
+      "hex": "#F2CD37",
+      "quantity": 4
+    }
+  ]
+}

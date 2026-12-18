@@ -1,0 +1,1622 @@
+{
+  "pirate_spaceship": {
+    "name": "Pirate Spaceship",
+    "image_path": "../assets/pirate_spaceship.png",
+    "pass1_stats": {
+      "total_voxels": 918,
+      "filled_voxels": 918,
+      "fill_pct": 100.0,
+      "bricks_placed": 71,
+      "connected_bricks": 71,
+      "floating_bricks": 0,
+      "detached_bricks": 0,
+      "components": 1,
+      "connectivity_pct": 100.0
+    },
+    "pass2_stats": {
+      "total_bricks": 71,
+      "exterior_bricks": 62,
+      "interior_bricks": 9,
+      "theme_matches": 46,
+      "exterior_theme_match_pct": 74.2,
+      "swaps_total": 25,
+      "hidden_interior_swaps": 9,
+      "visible_exterior_swaps": 16
+    },
+    "inventory_verified_exact": true,
+    "instructions": [
+      {
+        "title": "Step 1: Lower Keel & Hull Base",
+        "z_range": [
+          0,
+          3
+        ],
+        "brick_count": 10,
+        "swap_count": 1,
+        "hidden_swap_count": 0,
+        "callouts": [
+          {
+            "qty": 1,
+            "color_name": "Dark Green",
+            "color_hex": "#184632",
+            "target_color": "Black",
+            "dims": "2×4 brick",
+            "region": "Lower Hull",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab your Dark Green 2×4 brick (Lower Hull) — should be black, we're out so look for your dark green one here."
+          },
+          {
+            "qty": 6,
+            "color_name": "Black",
+            "color_hex": "#05131D",
+            "target_color": "Black",
+            "dims": "2×3 brick",
+            "region": "Lower Hull",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab 6× Black 2×3 brick for the lower hull."
+          },
+          {
+            "qty": 2,
+            "color_name": "Black",
+            "color_hex": "#05131D",
+            "target_color": "Black",
+            "dims": "2×6 brick",
+            "region": "Lower Hull",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab 2× Black 2×6 brick for the lower hull."
+          },
+          {
+            "qty": 1,
+            "color_name": "Black",
+            "color_hex": "#05131D",
+            "target_color": "Black",
+            "dims": "1×2 brick",
+            "region": "Lower Hull",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab your Black 1×2 brick for the lower hull."
+          }
+        ]
+      },
+      {
+        "title": "Step 2: Main Hull, Swept Wings & Thrusters",
+        "z_range": [
+          3,
+          6
+        ],
+        "brick_count": 20,
+        "swap_count": 16,
+        "hidden_swap_count": 7,
+        "callouts": [
+          {
+            "qty": 2,
+            "color_name": "Red",
+            "color_hex": "#C91A09",
+            "target_color": "Black",
+            "dims": "1×6 brick",
+            "region": "Main Hull",
+            "is_interior": true,
+            "is_swap": true,
+            "text": "Grab 2× Red 1×6 brick (Main Hull) — the main hull wants black, so we're hiding your red one inside!"
+          },
+          {
+            "qty": 2,
+            "color_name": "Lime",
+            "color_hex": "#BBE90B",
+            "target_color": "Black",
+            "dims": "2×3 brick",
+            "region": "Main Hull",
+            "is_interior": true,
+            "is_swap": true,
+            "text": "Grab 2× Lime 2×3 brick (Main Hull) — the main hull wants black, so we're hiding your lime one inside!"
+          },
+          {
+            "qty": 1,
+            "color_name": "Lime",
+            "color_hex": "#BBE90B",
+            "target_color": "Black",
+            "dims": "2×4 brick",
+            "region": "Main Hull",
+            "is_interior": true,
+            "is_swap": true,
+            "text": "Grab your Lime 2×4 brick (Main Hull) — the main hull wants black, so we're hiding your lime one inside!"
+          },
+          {
+            "qty": 1,
+            "color_name": "Lime",
+            "color_hex": "#BBE90B",
+            "target_color": "Black",
+            "dims": "1×1 brick",
+            "region": "Main Hull",
+            "is_interior": true,
+            "is_swap": true,
+            "text": "Grab your Lime 1×1 brick (Main Hull) — the main hull wants black, so we're hiding your lime one inside!"
+          },
+          {
+            "qty": 1,
+            "color_name": "Tan",
+            "color_hex": "#E4CD9E",
+            "target_color": "Black",
+            "dims": "1×3 brick",
+            "region": "Main Hull",
+            "is_interior": true,
+            "is_swap": true,
+            "text": "Grab your Tan 1×3 brick (Main Hull) — the main hull wants black, so we're hiding your tan one inside!"
+          },
+          {
+            "qty": 2,
+            "color_name": "Dark Orange",
+            "color_hex": "#A95500",
+            "target_color": "Black",
+            "dims": "1×6 brick",
+            "region": "Main Hull",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab 2× Dark Orange 1×6 brick (Main Hull) — should be black, we're out so look for your dark orange one here."
+          },
+          {
+            "qty": 2,
+            "color_name": "Reddish Brown",
+            "color_hex": "#582A12",
+            "target_color": "Dark Bluish Gray",
+            "dims": "2×3 brick",
+            "region": "Port Wing",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab 2× Reddish Brown 2×3 brick (Port Wing) — should be dark bluish gray, we're out so look for your reddish brown one here."
+          },
+          {
+            "qty": 1,
+            "color_name": "Dark Green",
+            "color_hex": "#184632",
+            "target_color": "Black",
+            "dims": "2×4 brick",
+            "region": "Bow",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab your Dark Green 2×4 brick (Bow) — should be black, we're out so look for your dark green one here."
+          },
+          {
+            "qty": 1,
+            "color_name": "Dark Green",
+            "color_hex": "#184632",
+            "target_color": "Black",
+            "dims": "2×4 brick",
+            "region": "Main Hull",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab your Dark Green 2×4 brick (Main Hull) — should be black, we're out so look for your dark green one here."
+          },
+          {
+            "qty": 1,
+            "color_name": "Light Bluish Gray",
+            "color_hex": "#A0A5A9",
+            "target_color": "Medium Azure",
+            "dims": "1×1 brick",
+            "region": "Port Thruster",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab your Light Bluish Gray 1×1 brick (Port Thruster) — should be medium azure, we're out so look for your light bluish gray one here."
+          },
+          {
+            "qty": 1,
+            "color_name": "Light Bluish Gray",
+            "color_hex": "#A0A5A9",
+            "target_color": "Medium Azure",
+            "dims": "1×1 brick",
+            "region": "Starboard Thruster",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab your Light Bluish Gray 1×1 brick (Starboard Thruster) — should be medium azure, we're out so look for your light bluish gray one here."
+          },
+          {
+            "qty": 1,
+            "color_name": "Reddish Brown",
+            "color_hex": "#582A12",
+            "target_color": "Dark Bluish Gray",
+            "dims": "2×3 brick",
+            "region": "Starboard Wing",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab your Reddish Brown 2×3 brick (Starboard Wing) — should be dark bluish gray, we're out so look for your reddish brown one here."
+          },
+          {
+            "qty": 2,
+            "color_name": "Black",
+            "color_hex": "#05131D",
+            "target_color": "Black",
+            "dims": "1×2 brick",
+            "region": "Main Hull",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab 2× Black 1×2 brick for the main hull."
+          },
+          {
+            "qty": 1,
+            "color_name": "Black",
+            "color_hex": "#05131D",
+            "target_color": "Black",
+            "dims": "2×3 brick",
+            "region": "Main Hull",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab your Black 2×3 brick for the main hull."
+          },
+          {
+            "qty": 1,
+            "color_name": "Orange",
+            "color_hex": "#FE8A18",
+            "target_color": "Orange",
+            "dims": "2×4 brick",
+            "region": "Main Thruster",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab your Orange 2×4 brick for the main thruster."
+          }
+        ]
+      },
+      {
+        "title": "Step 3: Wooden Deck, Rails & Gold Bowsprit",
+        "z_range": [
+          6,
+          9
+        ],
+        "brick_count": 23,
+        "swap_count": 7,
+        "hidden_swap_count": 2,
+        "callouts": [
+          {
+            "qty": 1,
+            "color_name": "Lime",
+            "color_hex": "#BBE90B",
+            "target_color": "Reddish Brown",
+            "dims": "2×2 brick",
+            "region": "Ship Deck",
+            "is_interior": true,
+            "is_swap": true,
+            "text": "Grab your Lime 2×2 brick (Ship Deck) — the ship deck wants reddish brown, so we're hiding your lime one inside!"
+          },
+          {
+            "qty": 1,
+            "color_name": "Lime",
+            "color_hex": "#BBE90B",
+            "target_color": "Reddish Brown",
+            "dims": "1×2 brick",
+            "region": "Ship Deck",
+            "is_interior": true,
+            "is_swap": true,
+            "text": "Grab your Lime 1×2 brick (Ship Deck) — the ship deck wants reddish brown, so we're hiding your lime one inside!"
+          },
+          {
+            "qty": 2,
+            "color_name": "Magenta",
+            "color_hex": "#923978",
+            "target_color": "Black",
+            "dims": "1×1 brick",
+            "region": "Hull Rail",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab 2× Magenta 1×1 brick (Hull Rail) — should be black, we're out so look for your magenta one here."
+          },
+          {
+            "qty": 2,
+            "color_name": "Dark Bluish Gray",
+            "color_hex": "#6C6E68",
+            "target_color": "Reddish Brown",
+            "dims": "2×4 brick",
+            "region": "Ship Deck",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab 2× Dark Bluish Gray 2×4 brick (Ship Deck) — should be reddish brown, we're out so look for your dark bluish gray one here."
+          },
+          {
+            "qty": 1,
+            "color_name": "Dark Green",
+            "color_hex": "#184632",
+            "target_color": "Black",
+            "dims": "2×4 brick",
+            "region": "Hull Rail",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab your Dark Green 2×4 brick (Hull Rail) — should be black, we're out so look for your dark green one here."
+          },
+          {
+            "qty": 3,
+            "color_name": "Reddish Brown",
+            "color_hex": "#582A12",
+            "target_color": "Reddish Brown",
+            "dims": "1×4 brick",
+            "region": "Ship Deck",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab 3× Reddish Brown 1×4 brick for the ship deck."
+          },
+          {
+            "qty": 2,
+            "color_name": "Black",
+            "color_hex": "#05131D",
+            "target_color": "Black",
+            "dims": "1×2 brick",
+            "region": "Bow",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab 2× Black 1×2 brick for the bow."
+          },
+          {
+            "qty": 2,
+            "color_name": "Black",
+            "color_hex": "#05131D",
+            "target_color": "Black",
+            "dims": "1×2 brick",
+            "region": "Hull Rail",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab 2× Black 1×2 brick for the hull rail."
+          },
+          {
+            "qty": 2,
+            "color_name": "Reddish Brown",
+            "color_hex": "#582A12",
+            "target_color": "Reddish Brown",
+            "dims": "1×1 brick",
+            "region": "Ship Deck",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab 2× Reddish Brown 1×1 brick for the ship deck."
+          },
+          {
+            "qty": 2,
+            "color_name": "Dark Red",
+            "color_hex": "#720E0F",
+            "target_color": "Reddish Brown",
+            "dims": "2×2 brick",
+            "region": "Ship Deck",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab 2× Dark Red 2×2 brick for the ship deck."
+          },
+          {
+            "qty": 1,
+            "color_name": "Yellow",
+            "color_hex": "#F2CD37",
+            "target_color": "Yellow",
+            "dims": "2×4 brick",
+            "region": "Bowsprit",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab your Yellow 2×4 brick for the bowsprit."
+          },
+          {
+            "qty": 1,
+            "color_name": "Orange",
+            "color_hex": "#FE8A18",
+            "target_color": "Orange",
+            "dims": "1×4 brick",
+            "region": "Main Thruster",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab your Orange 1×4 brick for the main thruster."
+          },
+          {
+            "qty": 1,
+            "color_name": "Dark Bluish Gray",
+            "color_hex": "#6C6E68",
+            "target_color": "Dark Bluish Gray",
+            "dims": "2×4 brick",
+            "region": "Port Wing",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab your Dark Bluish Gray 2×4 brick for the port wing."
+          },
+          {
+            "qty": 1,
+            "color_name": "Dark Red",
+            "color_hex": "#720E0F",
+            "target_color": "Reddish Brown",
+            "dims": "1×2 brick",
+            "region": "Ship Deck",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab your Dark Red 1×2 brick for the ship deck."
+          },
+          {
+            "qty": 1,
+            "color_name": "Medium Azure",
+            "color_hex": "#36AEBF",
+            "target_color": "Medium Azure",
+            "dims": "1×4 brick",
+            "region": "Starboard Thruster",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab your Medium Azure 1×4 brick for the starboard thruster."
+          }
+        ]
+      },
+      {
+        "title": "Step 4: Captain's Quarterdeck & Mast Base",
+        "z_range": [
+          9,
+          12
+        ],
+        "brick_count": 8,
+        "swap_count": 1,
+        "hidden_swap_count": 0,
+        "callouts": [
+          {
+            "qty": 1,
+            "color_name": "Medium Nougat",
+            "color_hex": "#AA7D55",
+            "target_color": "Reddish Brown",
+            "dims": "2×2 brick",
+            "region": "Captain's Cabin",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab your Medium Nougat 2×2 brick (Captain's Cabin) — should be reddish brown, we're out so look for your medium nougat one here."
+          },
+          {
+            "qty": 2,
+            "color_name": "Dark Red",
+            "color_hex": "#720E0F",
+            "target_color": "Reddish Brown",
+            "dims": "1×2 brick",
+            "region": "Captain's Cabin",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab 2× Dark Red 1×2 brick for the captain's cabin."
+          },
+          {
+            "qty": 2,
+            "color_name": "Dark Red",
+            "color_hex": "#720E0F",
+            "target_color": "Reddish Brown",
+            "dims": "1×1 brick",
+            "region": "Captain's Cabin",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab 2× Dark Red 1×1 brick for the captain's cabin."
+          },
+          {
+            "qty": 1,
+            "color_name": "Reddish Brown",
+            "color_hex": "#582A12",
+            "target_color": "Reddish Brown",
+            "dims": "1×4 brick",
+            "region": "Captain's Cabin",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab your Reddish Brown 1×4 brick for the captain's cabin."
+          },
+          {
+            "qty": 1,
+            "color_name": "Dark Red",
+            "color_hex": "#720E0F",
+            "target_color": "Reddish Brown",
+            "dims": "2×2 brick",
+            "region": "Captain's Cabin",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab your Dark Red 2×2 brick for the captain's cabin."
+          },
+          {
+            "qty": 1,
+            "color_name": "Dark Red",
+            "color_hex": "#720E0F",
+            "target_color": "Reddish Brown",
+            "dims": "2×2 brick",
+            "region": "Main Mast",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab your Dark Red 2×2 brick for the main mast."
+          }
+        ]
+      },
+      {
+        "title": "Step 5: Tall Mast, White Sail & Pirate Flag",
+        "z_range": [
+          12,
+          24
+        ],
+        "brick_count": 10,
+        "swap_count": 0,
+        "hidden_swap_count": 0,
+        "callouts": [
+          {
+            "qty": 7,
+            "color_name": "White",
+            "color_hex": "#FFFFFF",
+            "target_color": "White",
+            "dims": "1×2 brick",
+            "region": "Pirate Sail",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab 7× White 1×2 brick for the pirate sail."
+          },
+          {
+            "qty": 1,
+            "color_name": "Black",
+            "color_hex": "#05131D",
+            "target_color": "Black",
+            "dims": "1×2 brick",
+            "region": "Jolly Roger Emblem",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab your Black 1×2 brick for the jolly roger emblem."
+          },
+          {
+            "qty": 1,
+            "color_name": "Dark Red",
+            "color_hex": "#720E0F",
+            "target_color": "Reddish Brown",
+            "dims": "1×2 brick",
+            "region": "Main Mast",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab your Dark Red 1×2 brick for the main mast."
+          },
+          {
+            "qty": 1,
+            "color_name": "Black",
+            "color_hex": "#05131D",
+            "target_color": "Black",
+            "dims": "2×3 brick",
+            "region": "Pirate Flag",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab your Black 2×3 brick for the pirate flag."
+          }
+        ]
+      }
+    ]
+  },
+  "t_rex": {
+    "name": "T-Rex",
+    "image_path": "../assets/t_rex.png",
+    "pass1_stats": {
+      "total_voxels": 636,
+      "filled_voxels": 636,
+      "fill_pct": 100.0,
+      "bricks_placed": 40,
+      "connected_bricks": 40,
+      "floating_bricks": 0,
+      "detached_bricks": 0,
+      "components": 1,
+      "connectivity_pct": 100.0
+    },
+    "pass2_stats": {
+      "total_bricks": 40,
+      "exterior_bricks": 40,
+      "interior_bricks": 0,
+      "theme_matches": 19,
+      "exterior_theme_match_pct": 47.5,
+      "swaps_total": 21,
+      "hidden_interior_swaps": 0,
+      "visible_exterior_swaps": 21
+    },
+    "inventory_verified_exact": true,
+    "instructions": [
+      {
+        "title": "Step 1: Sturdy Feet & Claws",
+        "z_range": [
+          0,
+          3
+        ],
+        "brick_count": 4,
+        "swap_count": 0,
+        "hidden_swap_count": 0,
+        "callouts": [
+          {
+            "qty": 2,
+            "color_name": "Tan",
+            "color_hex": "#E4CD9E",
+            "target_color": "Tan",
+            "dims": "1×2 brick",
+            "region": "Claws",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab 2× Tan 1×2 brick for the claws."
+          },
+          {
+            "qty": 1,
+            "color_name": "Green",
+            "color_hex": "#237841",
+            "target_color": "Green",
+            "dims": "2×4 brick",
+            "region": "Left Foot",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab your Green 2×4 brick for the left foot."
+          },
+          {
+            "qty": 1,
+            "color_name": "Green",
+            "color_hex": "#237841",
+            "target_color": "Green",
+            "dims": "2×4 brick",
+            "region": "Right Foot",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab your Green 2×4 brick for the right foot."
+          }
+        ]
+      },
+      {
+        "title": "Step 2: Thick Legs",
+        "z_range": [
+          3,
+          6
+        ],
+        "brick_count": 4,
+        "swap_count": 0,
+        "hidden_swap_count": 0,
+        "callouts": [
+          {
+            "qty": 1,
+            "color_name": "Green",
+            "color_hex": "#237841",
+            "target_color": "Green",
+            "dims": "2×4 brick",
+            "region": "Left Leg",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab your Green 2×4 brick for the left leg."
+          },
+          {
+            "qty": 1,
+            "color_name": "Bright Green",
+            "color_hex": "#4B9F4A",
+            "target_color": "Green",
+            "dims": "1×2 brick",
+            "region": "Left Leg",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab your Bright Green 1×2 brick for the left leg."
+          },
+          {
+            "qty": 1,
+            "color_name": "Green",
+            "color_hex": "#237841",
+            "target_color": "Green",
+            "dims": "2×4 brick",
+            "region": "Right Leg",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab your Green 2×4 brick for the right leg."
+          },
+          {
+            "qty": 1,
+            "color_name": "Bright Green",
+            "color_hex": "#4B9F4A",
+            "target_color": "Green",
+            "dims": "1×2 brick",
+            "region": "Right Leg",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab your Bright Green 1×2 brick for the right leg."
+          }
+        ]
+      },
+      {
+        "title": "Step 3: Hips, Lower Belly & Tail Base",
+        "z_range": [
+          6,
+          9
+        ],
+        "brick_count": 4,
+        "swap_count": 2,
+        "hidden_swap_count": 0,
+        "callouts": [
+          {
+            "qty": 2,
+            "color_name": "Dark Green",
+            "color_hex": "#184632",
+            "target_color": "Green",
+            "dims": "2×4 brick",
+            "region": "Body & Hips",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab 2× Dark Green 2×4 brick (Body & Hips) — should be green, we're out so look for your dark green one here."
+          },
+          {
+            "qty": 2,
+            "color_name": "Bright Green",
+            "color_hex": "#4B9F4A",
+            "target_color": "Green",
+            "dims": "2×6 brick",
+            "region": "Body & Hips",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab 2× Bright Green 2×6 brick for the body & hips."
+          }
+        ]
+      },
+      {
+        "title": "Step 4: Chunky Torso, Tail & Tiny Arms",
+        "z_range": [
+          9,
+          12
+        ],
+        "brick_count": 7,
+        "swap_count": 5,
+        "hidden_swap_count": 0,
+        "callouts": [
+          {
+            "qty": 2,
+            "color_name": "Tan",
+            "color_hex": "#E4CD9E",
+            "target_color": "Lime",
+            "dims": "1×3 brick",
+            "region": "Tiny Arms",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab 2× Tan 1×3 brick (Tiny Arms) — should be lime, we're out so look for your tan one here."
+          },
+          {
+            "qty": 2,
+            "color_name": "Dark Green",
+            "color_hex": "#184632",
+            "target_color": "Green",
+            "dims": "2×4 brick",
+            "region": "Torso",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab 2× Dark Green 2×4 brick (Torso) — should be green, we're out so look for your dark green one here."
+          },
+          {
+            "qty": 1,
+            "color_name": "Reddish Brown",
+            "color_hex": "#582A12",
+            "target_color": "Green",
+            "dims": "2×3 brick",
+            "region": "Tail",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab your Reddish Brown 2×3 brick (Tail) — should be green, we're out so look for your reddish brown one here."
+          },
+          {
+            "qty": 2,
+            "color_name": "Green",
+            "color_hex": "#237841",
+            "target_color": "Green",
+            "dims": "2×2 brick",
+            "region": "Torso",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab 2× Green 2×2 brick for the torso."
+          }
+        ]
+      },
+      {
+        "title": "Step 5: Shoulders & Back Ridge",
+        "z_range": [
+          12,
+          15
+        ],
+        "brick_count": 4,
+        "swap_count": 4,
+        "hidden_swap_count": 0,
+        "callouts": [
+          {
+            "qty": 2,
+            "color_name": "Dark Orange",
+            "color_hex": "#A95500",
+            "target_color": "Green",
+            "dims": "1×6 brick",
+            "region": "Upper Torso",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab 2× Dark Orange 1×6 brick (Upper Torso) — should be green, we're out so look for your dark orange one here."
+          },
+          {
+            "qty": 1,
+            "color_name": "Black",
+            "color_hex": "#05131D",
+            "target_color": "Dark Green",
+            "dims": "2×6 brick",
+            "region": "Back Ridge",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab your Black 2×6 brick (Back Ridge) — should be dark green, we're out so look for your black one here."
+          },
+          {
+            "qty": 1,
+            "color_name": "Black",
+            "color_hex": "#05131D",
+            "target_color": "Dark Green",
+            "dims": "2×3 brick",
+            "region": "Tail",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab your Black 2×3 brick (Tail) — should be dark green, we're out so look for your black one here."
+          }
+        ]
+      },
+      {
+        "title": "Step 6: Neck, Open Roaring Jaw & Teeth",
+        "z_range": [
+          15,
+          21
+        ],
+        "brick_count": 11,
+        "swap_count": 5,
+        "hidden_swap_count": 0,
+        "callouts": [
+          {
+            "qty": 2,
+            "color_name": "Dark Green",
+            "color_hex": "#184632",
+            "target_color": "Green",
+            "dims": "1×2 brick",
+            "region": "Head",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab 2× Dark Green 1×2 brick (Head) — should be green, we're out so look for your dark green one here."
+          },
+          {
+            "qty": 2,
+            "color_name": "Reddish Brown",
+            "color_hex": "#582A12",
+            "target_color": "Green",
+            "dims": "2×3 brick",
+            "region": "Neck & Jaw",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab 2× Reddish Brown 2×3 brick (Neck & Jaw) — should be green, we're out so look for your reddish brown one here."
+          },
+          {
+            "qty": 1,
+            "color_name": "Black",
+            "color_hex": "#05131D",
+            "target_color": "Green",
+            "dims": "2×6 brick",
+            "region": "Neck & Jaw",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab your Black 2×6 brick (Neck & Jaw) — should be green, we're out so look for your black one here."
+          },
+          {
+            "qty": 2,
+            "color_name": "Green",
+            "color_hex": "#237841",
+            "target_color": "Green",
+            "dims": "2×2 brick",
+            "region": "Head",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab 2× Green 2×2 brick for the head."
+          },
+          {
+            "qty": 2,
+            "color_name": "Bright Green",
+            "color_hex": "#4B9F4A",
+            "target_color": "Green",
+            "dims": "1×2 brick",
+            "region": "Neck & Jaw",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab 2× Bright Green 1×2 brick for the neck & jaw."
+          },
+          {
+            "qty": 2,
+            "color_name": "White",
+            "color_hex": "#FFFFFF",
+            "target_color": "White",
+            "dims": "1×1 brick",
+            "region": "Teeth",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab 2× White 1×1 brick for the teeth."
+          }
+        ]
+      },
+      {
+        "title": "Step 7: Upper Snout & Eyes",
+        "z_range": [
+          21,
+          24
+        ],
+        "brick_count": 6,
+        "swap_count": 5,
+        "hidden_swap_count": 0,
+        "callouts": [
+          {
+            "qty": 1,
+            "color_name": "Dark Bluish Gray",
+            "color_hex": "#6C6E68",
+            "target_color": "Green",
+            "dims": "2×4 brick",
+            "region": "Upper Snout",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab your Dark Bluish Gray 2×4 brick (Upper Snout) — should be green, we're out so look for your dark bluish gray one here."
+          },
+          {
+            "qty": 1,
+            "color_name": "Red",
+            "color_hex": "#C91A09",
+            "target_color": "Green",
+            "dims": "1×6 brick",
+            "region": "Upper Snout",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab your Red 1×6 brick (Upper Snout) — should be green, we're out so look for your red one here."
+          },
+          {
+            "qty": 1,
+            "color_name": "Tan",
+            "color_hex": "#E4CD9E",
+            "target_color": "Green",
+            "dims": "1×3 brick",
+            "region": "Upper Snout",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab your Tan 1×3 brick (Upper Snout) — should be green, we're out so look for your tan one here."
+          },
+          {
+            "qty": 1,
+            "color_name": "Medium Azure",
+            "color_hex": "#36AEBF",
+            "target_color": "Green",
+            "dims": "1×4 brick",
+            "region": "Upper Snout",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab your Medium Azure 1×4 brick (Upper Snout) — should be green, we're out so look for your medium azure one here."
+          },
+          {
+            "qty": 1,
+            "color_name": "Light Bluish Gray",
+            "color_hex": "#A0A5A9",
+            "target_color": "Green",
+            "dims": "1×1 brick",
+            "region": "Upper Snout",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab your Light Bluish Gray 1×1 brick (Upper Snout) — should be green, we're out so look for your light bluish gray one here."
+          },
+          {
+            "qty": 1,
+            "color_name": "Dark Green",
+            "color_hex": "#184632",
+            "target_color": "Dark Green",
+            "dims": "1×2 brick",
+            "region": "Brow Ridge",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab your Dark Green 1×2 brick for the brow ridge."
+          }
+        ]
+      }
+    ]
+  },
+  "medieval_castle_tower": {
+    "name": "Medieval Castle Tower",
+    "image_path": "../assets/medieval_castle_tower.png",
+    "pass1_stats": {
+      "total_voxels": 1443,
+      "filled_voxels": 1443,
+      "fill_pct": 100.0,
+      "bricks_placed": 103,
+      "connected_bricks": 103,
+      "floating_bricks": 0,
+      "detached_bricks": 0,
+      "components": 1,
+      "connectivity_pct": 100.0
+    },
+    "pass2_stats": {
+      "total_bricks": 103,
+      "exterior_bricks": 96,
+      "interior_bricks": 7,
+      "theme_matches": 45,
+      "exterior_theme_match_pct": 46.9,
+      "swaps_total": 58,
+      "hidden_interior_swaps": 7,
+      "visible_exterior_swaps": 51
+    },
+    "inventory_verified_exact": true,
+    "instructions": [
+      {
+        "title": "Step 1: Stone Foundation & Buttresses",
+        "z_range": [
+          0,
+          3
+        ],
+        "brick_count": 20,
+        "swap_count": 15,
+        "hidden_swap_count": 5,
+        "callouts": [
+          {
+            "qty": 4,
+            "color_name": "Lime",
+            "color_hex": "#BBE90B",
+            "target_color": "Dark Bluish Gray",
+            "dims": "1×1 brick",
+            "region": "Corner Buttress",
+            "is_interior": true,
+            "is_swap": true,
+            "text": "Grab 4× Lime 1×1 brick (Corner Buttress) — the corner buttress wants dark bluish gray, so we're hiding your lime one inside!"
+          },
+          {
+            "qty": 1,
+            "color_name": "Lime",
+            "color_hex": "#BBE90B",
+            "target_color": "Dark Bluish Gray",
+            "dims": "2×3 brick",
+            "region": "Stone Foundation",
+            "is_interior": true,
+            "is_swap": true,
+            "text": "Grab your Lime 2×3 brick (Stone Foundation) — the stone foundation wants dark bluish gray, so we're hiding your lime one inside!"
+          },
+          {
+            "qty": 3,
+            "color_name": "Medium Nougat",
+            "color_hex": "#AA7D55",
+            "target_color": "Dark Bluish Gray",
+            "dims": "1×1 brick",
+            "region": "Corner Buttress",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab 3× Medium Nougat 1×1 brick (Corner Buttress) — should be dark bluish gray, we're out so look for your medium nougat one here."
+          },
+          {
+            "qty": 2,
+            "color_name": "Black",
+            "color_hex": "#05131D",
+            "target_color": "Dark Bluish Gray",
+            "dims": "2×6 brick",
+            "region": "Stone Foundation",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab 2× Black 2×6 brick (Stone Foundation) — should be dark bluish gray, we're out so look for your black one here."
+          },
+          {
+            "qty": 2,
+            "color_name": "Dark Orange",
+            "color_hex": "#A95500",
+            "target_color": "Dark Bluish Gray",
+            "dims": "1×6 brick",
+            "region": "Stone Foundation",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab 2× Dark Orange 1×6 brick (Stone Foundation) — should be dark bluish gray, we're out so look for your dark orange one here."
+          },
+          {
+            "qty": 2,
+            "color_name": "Reddish Brown",
+            "color_hex": "#582A12",
+            "target_color": "Dark Bluish Gray",
+            "dims": "2×3 brick",
+            "region": "Stone Foundation",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab 2× Reddish Brown 2×3 brick (Stone Foundation) — should be dark bluish gray, we're out so look for your reddish brown one here."
+          },
+          {
+            "qty": 1,
+            "color_name": "Black",
+            "color_hex": "#05131D",
+            "target_color": "Dark Bluish Gray",
+            "dims": "2×3 brick",
+            "region": "Stone Foundation",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab your Black 2×3 brick (Stone Foundation) — should be dark bluish gray, we're out so look for your black one here."
+          },
+          {
+            "qty": 4,
+            "color_name": "Dark Bluish Gray",
+            "color_hex": "#6C6E68",
+            "target_color": "Dark Bluish Gray",
+            "dims": "1×2 brick",
+            "region": "Corner Buttress",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab 4× Dark Bluish Gray 1×2 brick for the corner buttress."
+          },
+          {
+            "qty": 1,
+            "color_name": "Light Bluish Gray",
+            "color_hex": "#A0A5A9",
+            "target_color": "Dark Bluish Gray",
+            "dims": "1×1 brick",
+            "region": "Corner Buttress",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab your Light Bluish Gray 1×1 brick for the corner buttress."
+          }
+        ]
+      },
+      {
+        "title": "Step 2: Lower Keep & Recessed Doorway",
+        "z_range": [
+          3,
+          6
+        ],
+        "brick_count": 15,
+        "swap_count": 7,
+        "hidden_swap_count": 0,
+        "callouts": [
+          {
+            "qty": 4,
+            "color_name": "Tan",
+            "color_hex": "#E4CD9E",
+            "target_color": "Light Bluish Gray",
+            "dims": "1×3 brick",
+            "region": "Lower Stone Wall",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab 4× Tan 1×3 brick (Lower Stone Wall) — should be light bluish gray, we're out so look for your tan one here."
+          },
+          {
+            "qty": 2,
+            "color_name": "Bright Green",
+            "color_hex": "#4B9F4A",
+            "target_color": "Light Bluish Gray",
+            "dims": "2×6 brick",
+            "region": "Lower Stone Wall",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab 2× Bright Green 2×6 brick (Lower Stone Wall) — should be light bluish gray, we're out so look for your bright green one here."
+          },
+          {
+            "qty": 1,
+            "color_name": "Medium Nougat",
+            "color_hex": "#AA7D55",
+            "target_color": "Tan",
+            "dims": "1×1 brick",
+            "region": "Stone Trim",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab your Medium Nougat 1×1 brick (Stone Trim) — should be tan, we're out so look for your medium nougat one here."
+          },
+          {
+            "qty": 4,
+            "color_name": "Dark Tan",
+            "color_hex": "#958A73",
+            "target_color": "Dark Bluish Gray",
+            "dims": "2×2 brick",
+            "region": "Corner Buttress",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab 4× Dark Tan 2×2 brick for the corner buttress."
+          },
+          {
+            "qty": 2,
+            "color_name": "Light Bluish Gray",
+            "color_hex": "#A0A5A9",
+            "target_color": "Light Bluish Gray",
+            "dims": "2×4 brick",
+            "region": "Lower Stone Wall",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab 2× Light Bluish Gray 2×4 brick for the lower stone wall."
+          },
+          {
+            "qty": 1,
+            "color_name": "Light Bluish Gray",
+            "color_hex": "#A0A5A9",
+            "target_color": "Light Bluish Gray",
+            "dims": "1×1 brick",
+            "region": "Lower Stone Wall",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab your Light Bluish Gray 1×1 brick for the lower stone wall."
+          },
+          {
+            "qty": 1,
+            "color_name": "Light Bluish Gray",
+            "color_hex": "#A0A5A9",
+            "target_color": "Light Bluish Gray",
+            "dims": "1×4 brick",
+            "region": "Lower Stone Wall",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab your Light Bluish Gray 1×4 brick for the lower stone wall."
+          }
+        ]
+      },
+      {
+        "title": "Step 3: Mid Keep Walls & Corner Trim",
+        "z_range": [
+          6,
+          9
+        ],
+        "brick_count": 8,
+        "swap_count": 4,
+        "hidden_swap_count": 0,
+        "callouts": [
+          {
+            "qty": 2,
+            "color_name": "Medium Azure",
+            "color_hex": "#36AEBF",
+            "target_color": "Light Bluish Gray",
+            "dims": "2×4 brick",
+            "region": "Stone Wall",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab 2× Medium Azure 2×4 brick (Stone Wall) — should be light bluish gray, we're out so look for your medium azure one here."
+          },
+          {
+            "qty": 1,
+            "color_name": "Bright Pink",
+            "color_hex": "#E4ADC8",
+            "target_color": "Light Bluish Gray",
+            "dims": "2×2 brick",
+            "region": "Stone Wall",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab your Bright Pink 2×2 brick (Stone Wall) — should be light bluish gray, we're out so look for your bright pink one here."
+          },
+          {
+            "qty": 1,
+            "color_name": "Reddish Brown",
+            "color_hex": "#582A12",
+            "target_color": "Light Bluish Gray",
+            "dims": "2×3 brick",
+            "region": "Stone Wall",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab your Reddish Brown 2×3 brick (Stone Wall) — should be light bluish gray, we're out so look for your reddish brown one here."
+          },
+          {
+            "qty": 2,
+            "color_name": "Light Bluish Gray",
+            "color_hex": "#A0A5A9",
+            "target_color": "Light Bluish Gray",
+            "dims": "2×4 brick",
+            "region": "Stone Wall",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab 2× Light Bluish Gray 2×4 brick for the stone wall."
+          },
+          {
+            "qty": 1,
+            "color_name": "Dark Red",
+            "color_hex": "#720E0F",
+            "target_color": "Reddish Brown",
+            "dims": "1×2 brick",
+            "region": "Castle Door",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab your Dark Red 1×2 brick for the castle door."
+          },
+          {
+            "qty": 1,
+            "color_name": "Light Bluish Gray",
+            "color_hex": "#A0A5A9",
+            "target_color": "Light Bluish Gray",
+            "dims": "1×2 brick",
+            "region": "Stone Wall",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab your Light Bluish Gray 1×2 brick for the stone wall."
+          }
+        ]
+      },
+      {
+        "title": "Step 4: Door Lintel & Arrow-Slit Windows",
+        "z_range": [
+          9,
+          18
+        ],
+        "brick_count": 31,
+        "swap_count": 17,
+        "hidden_swap_count": 2,
+        "callouts": [
+          {
+            "qty": 2,
+            "color_name": "Lime",
+            "color_hex": "#BBE90B",
+            "target_color": "Light Bluish Gray",
+            "dims": "1×1 brick",
+            "region": "Stone Wall",
+            "is_interior": true,
+            "is_swap": true,
+            "text": "Grab 2× Lime 1×1 brick (Stone Wall) — the stone wall wants light bluish gray, so we're hiding your lime one inside!"
+          },
+          {
+            "qty": 4,
+            "color_name": "Bright Pink",
+            "color_hex": "#E4ADC8",
+            "target_color": "Light Bluish Gray",
+            "dims": "2×4 brick",
+            "region": "Upper Stone Wall",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab 4× Bright Pink 2×4 brick (Upper Stone Wall) — should be light bluish gray, we're out so look for your bright pink one here."
+          },
+          {
+            "qty": 3,
+            "color_name": "Bright Pink",
+            "color_hex": "#E4ADC8",
+            "target_color": "Light Bluish Gray",
+            "dims": "1×4 brick",
+            "region": "Stone Wall",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab 3× Bright Pink 1×4 brick (Stone Wall) — should be light bluish gray, we're out so look for your bright pink one here."
+          },
+          {
+            "qty": 2,
+            "color_name": "Medium Azure",
+            "color_hex": "#36AEBF",
+            "target_color": "Light Bluish Gray",
+            "dims": "2×2 brick",
+            "region": "Upper Stone Wall",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab 2× Medium Azure 2×2 brick (Upper Stone Wall) — should be light bluish gray, we're out so look for your medium azure one here."
+          },
+          {
+            "qty": 2,
+            "color_name": "Medium Azure",
+            "color_hex": "#36AEBF",
+            "target_color": "Light Bluish Gray",
+            "dims": "1×4 brick",
+            "region": "Upper Stone Wall",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab 2× Medium Azure 1×4 brick (Upper Stone Wall) — should be light bluish gray, we're out so look for your medium azure one here."
+          },
+          {
+            "qty": 1,
+            "color_name": "Medium Azure",
+            "color_hex": "#36AEBF",
+            "target_color": "Light Bluish Gray",
+            "dims": "2×4 brick",
+            "region": "Stone Wall",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab your Medium Azure 2×4 brick (Stone Wall) — should be light bluish gray, we're out so look for your medium azure one here."
+          },
+          {
+            "qty": 1,
+            "color_name": "Reddish Brown",
+            "color_hex": "#582A12",
+            "target_color": "Light Bluish Gray",
+            "dims": "2×3 brick",
+            "region": "Upper Stone Wall",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab your Reddish Brown 2×3 brick (Upper Stone Wall) — should be light bluish gray, we're out so look for your reddish brown one here."
+          },
+          {
+            "qty": 1,
+            "color_name": "Medium Azure",
+            "color_hex": "#36AEBF",
+            "target_color": "Light Bluish Gray",
+            "dims": "2×4 brick",
+            "region": "Upper Stone Wall",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab your Medium Azure 2×4 brick (Upper Stone Wall) — should be light bluish gray, we're out so look for your medium azure one here."
+          },
+          {
+            "qty": 1,
+            "color_name": "Bright Pink",
+            "color_hex": "#E4ADC8",
+            "target_color": "Light Bluish Gray",
+            "dims": "1×4 brick",
+            "region": "Upper Stone Wall",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab your Bright Pink 1×4 brick (Upper Stone Wall) — should be light bluish gray, we're out so look for your bright pink one here."
+          },
+          {
+            "qty": 3,
+            "color_name": "Light Bluish Gray",
+            "color_hex": "#A0A5A9",
+            "target_color": "Light Bluish Gray",
+            "dims": "1×4 brick",
+            "region": "Stone Wall",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab 3× Light Bluish Gray 1×4 brick for the stone wall."
+          },
+          {
+            "qty": 3,
+            "color_name": "Dark Tan",
+            "color_hex": "#958A73",
+            "target_color": "Light Bluish Gray",
+            "dims": "2×4 brick",
+            "region": "Upper Stone Wall",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab 3× Dark Tan 2×4 brick for the upper stone wall."
+          },
+          {
+            "qty": 3,
+            "color_name": "Light Bluish Gray",
+            "color_hex": "#A0A5A9",
+            "target_color": "Light Bluish Gray",
+            "dims": "1×2 brick",
+            "region": "Upper Stone Wall",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab 3× Light Bluish Gray 1×2 brick for the upper stone wall."
+          },
+          {
+            "qty": 2,
+            "color_name": "Light Bluish Gray",
+            "color_hex": "#A0A5A9",
+            "target_color": "Light Bluish Gray",
+            "dims": "1×2 brick",
+            "region": "Stone Wall",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab 2× Light Bluish Gray 1×2 brick for the stone wall."
+          },
+          {
+            "qty": 2,
+            "color_name": "Light Bluish Gray",
+            "color_hex": "#A0A5A9",
+            "target_color": "Light Bluish Gray",
+            "dims": "1×1 brick",
+            "region": "Stone Wall",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab 2× Light Bluish Gray 1×1 brick for the stone wall."
+          },
+          {
+            "qty": 1,
+            "color_name": "Dark Tan",
+            "color_hex": "#958A73",
+            "target_color": "Light Bluish Gray",
+            "dims": "2×4 brick",
+            "region": "Stone Wall",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab your Dark Tan 2×4 brick for the stone wall."
+          }
+        ]
+      },
+      {
+        "title": "Step 5: Overhanging Corbel & Wooden Deck",
+        "z_range": [
+          18,
+          21
+        ],
+        "brick_count": 17,
+        "swap_count": 6,
+        "hidden_swap_count": 0,
+        "callouts": [
+          {
+            "qty": 4,
+            "color_name": "Dark Green",
+            "color_hex": "#184632",
+            "target_color": "Dark Bluish Gray",
+            "dims": "2×4 brick",
+            "region": "Battlement Corbel",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab 4× Dark Green 2×4 brick (Battlement Corbel) — should be dark bluish gray, we're out so look for your dark green one here."
+          },
+          {
+            "qty": 1,
+            "color_name": "Green",
+            "color_hex": "#237841",
+            "target_color": "Dark Bluish Gray",
+            "dims": "2×4 brick",
+            "region": "Battlement Corbel",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab your Green 2×4 brick (Battlement Corbel) — should be dark bluish gray, we're out so look for your green one here."
+          },
+          {
+            "qty": 1,
+            "color_name": "Medium Nougat",
+            "color_hex": "#AA7D55",
+            "target_color": "Reddish Brown",
+            "dims": "2×2 brick",
+            "region": "Battlement Deck",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab your Medium Nougat 2×2 brick (Battlement Deck) — should be reddish brown, we're out so look for your medium nougat one here."
+          },
+          {
+            "qty": 4,
+            "color_name": "Dark Red",
+            "color_hex": "#720E0F",
+            "target_color": "Reddish Brown",
+            "dims": "2×2 brick",
+            "region": "Battlement Deck",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab 4× Dark Red 2×2 brick for the battlement deck."
+          },
+          {
+            "qty": 4,
+            "color_name": "Reddish Brown",
+            "color_hex": "#582A12",
+            "target_color": "Reddish Brown",
+            "dims": "1×4 brick",
+            "region": "Battlement Deck",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab 4× Reddish Brown 1×4 brick for the battlement deck."
+          },
+          {
+            "qty": 3,
+            "color_name": "Dark Bluish Gray",
+            "color_hex": "#6C6E68",
+            "target_color": "Dark Bluish Gray",
+            "dims": "2×4 brick",
+            "region": "Battlement Corbel",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab 3× Dark Bluish Gray 2×4 brick for the battlement corbel."
+          }
+        ]
+      },
+      {
+        "title": "Step 6: Crenellated Battlements & Royal Flag",
+        "z_range": [
+          21,
+          30
+        ],
+        "brick_count": 12,
+        "swap_count": 9,
+        "hidden_swap_count": 0,
+        "callouts": [
+          {
+            "qty": 7,
+            "color_name": "Bright Pink",
+            "color_hex": "#E4ADC8",
+            "target_color": "Light Bluish Gray",
+            "dims": "2×2 brick",
+            "region": "Crenellations",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab 7× Bright Pink 2×2 brick (Crenellations) — should be light bluish gray, we're out so look for your bright pink one here."
+          },
+          {
+            "qty": 1,
+            "color_name": "Orange",
+            "color_hex": "#FE8A18",
+            "target_color": "Red",
+            "dims": "1×4 brick",
+            "region": "Castle Flag",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab your Orange 1×4 brick (Castle Flag) — should be red, we're out so look for your orange one here."
+          },
+          {
+            "qty": 1,
+            "color_name": "Medium Nougat",
+            "color_hex": "#AA7D55",
+            "target_color": "Dark Bluish Gray",
+            "dims": "2×2 brick",
+            "region": "Flagpole",
+            "is_interior": false,
+            "is_swap": true,
+            "text": "Grab your Medium Nougat 2×2 brick (Flagpole) — should be dark bluish gray, we're out so look for your medium nougat one here."
+          },
+          {
+            "qty": 2,
+            "color_name": "Light Bluish Gray",
+            "color_hex": "#A0A5A9",
+            "target_color": "Light Bluish Gray",
+            "dims": "1×2 brick",
+            "region": "Crenellations",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab 2× Light Bluish Gray 1×2 brick for the crenellations."
+          },
+          {
+            "qty": 1,
+            "color_name": "Reddish Brown",
+            "color_hex": "#582A12",
+            "target_color": "Reddish Brown",
+            "dims": "1×1 brick",
+            "region": "Flagpole",
+            "is_interior": false,
+            "is_swap": false,
+            "text": "Grab your Reddish Brown 1×1 brick for the flagpole."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+data/*.csv.gz
+*.csv.gz
+.DS_Store
+_tmp_step_*.png

@@ -1,0 +1,3331 @@
+{
+  "set_num": "10698-1",
+  "set_name": "Large Creative Brick Box",
+  "year": 2015,
+  "rebrickable_inventory_id": 102864,
+  "total_pieces": 790,
+  "solver_usable_pieces": 460,
+  "category_counts": {
+    "plate": 49,
+    "specialty": 178,
+    "tile": 19,
+    "brick": 376,
+    "slope": 68,
+    "brick_round": 14,
+    "brick_tall": 8,
+    "slope_inv": 22,
+    "slope_low": 26,
+    "slope_tall": 16,
+    "plate_round": 14
+  },
+  "parts": [
+    {
+      "part_num": "11212",
+      "name": "Plate 3 x 3",
+      "color_id": 72,
+      "color_name": "Dark Bluish Gray",
+      "color_hex": "#6C6E68",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": [
+        3,
+        3,
+        1
+      ],
+      "category": "plate",
+      "solver_usable": true
+    },
+    {
+      "part_num": "14769",
+      "name": "Tile Round 2 x 2 with Bottom Stud Holder",
+      "color_id": 72,
+      "color_name": "Dark Bluish Gray",
+      "color_hex": "#6C6E68",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "15207",
+      "name": "Panel 1 x 4 x 1 with Rounded Corners [Thin Wall]",
+      "color_id": 70,
+      "color_name": "Reddish Brown",
+      "color_hex": "#582A12",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "15254",
+      "name": "Brick Arch 1 x 6 x 2 - Thin Top without Reinforced Underside [New Version]",
+      "color_id": 71,
+      "color_name": "Light Bluish Gray",
+      "color_hex": "#A0A5A9",
+      "is_trans": false,
+      "quantity": 1,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "15332",
+      "name": "Fence Spindled 1 x 4 x 2 [4 Top Studs]",
+      "color_id": 15,
+      "color_name": "White",
+      "color_hex": "#FFFFFF",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "15397",
+      "name": "Plate 3 x 3 Cross",
+      "color_id": 30,
+      "color_name": "Medium Lavender",
+      "color_hex": "#AC78BA",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "2431",
+      "name": "Tile 1 x 4 with Groove",
+      "color_id": 71,
+      "color_name": "Light Bluish Gray",
+      "color_hex": "#A0A5A9",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": [
+        4,
+        1,
+        1
+      ],
+      "category": "tile",
+      "solver_usable": false
+    },
+    {
+      "part_num": "2431",
+      "name": "Tile 1 x 4 with Groove",
+      "color_id": 2,
+      "color_name": "Green",
+      "color_hex": "#237841",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": [
+        4,
+        1,
+        1
+      ],
+      "category": "tile",
+      "solver_usable": false
+    },
+    {
+      "part_num": "2456",
+      "name": "Brick 2 x 6",
+      "color_id": 320,
+      "color_name": "Dark Red",
+      "color_hex": "#720E0F",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": [
+        6,
+        2,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "2456",
+      "name": "Brick 2 x 6",
+      "color_id": 10,
+      "color_name": "Bright Green",
+      "color_hex": "#4B9F4A",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": [
+        6,
+        2,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "2456",
+      "name": "Brick 2 x 6",
+      "color_id": 0,
+      "color_name": "Black",
+      "color_hex": "#05131D",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": [
+        6,
+        2,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "2458",
+      "name": "Brick Special 1 x 2 with Pin",
+      "color_id": 72,
+      "color_name": "Dark Bluish Gray",
+      "color_hex": "#6C6E68",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "2877",
+      "name": "Brick Special 1 x 2 with Grille",
+      "color_id": 15,
+      "color_name": "White",
+      "color_hex": "#FFFFFF",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        1,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "2926",
+      "name": "Plate Special 1 x 4 with Wheels Holder",
+      "color_id": 0,
+      "color_name": "Black",
+      "color_hex": "#05131D",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "3001",
+      "name": "Brick 2 x 4",
+      "color_id": 288,
+      "color_name": "Dark Green",
+      "color_hex": "#184632",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        4,
+        2,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3001",
+      "name": "Brick 2 x 4",
+      "color_id": 2,
+      "color_name": "Green",
+      "color_hex": "#237841",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        4,
+        2,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3001",
+      "name": "Brick 2 x 4",
+      "color_id": 25,
+      "color_name": "Orange",
+      "color_hex": "#FE8A18",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": [
+        4,
+        2,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3001",
+      "name": "Brick 2 x 4",
+      "color_id": 28,
+      "color_name": "Dark Tan",
+      "color_hex": "#958A73",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        4,
+        2,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3001",
+      "name": "Brick 2 x 4",
+      "color_id": 1,
+      "color_name": "Blue",
+      "color_hex": "#0055BF",
+      "is_trans": false,
+      "quantity": 6,
+      "dims": [
+        4,
+        2,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3001",
+      "name": "Brick 2 x 4",
+      "color_id": 19,
+      "color_name": "Tan",
+      "color_hex": "#E4CD9E",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": [
+        4,
+        2,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3001",
+      "name": "Brick 2 x 4",
+      "color_id": 85,
+      "color_name": "Dark Purple",
+      "color_hex": "#3F3691",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        4,
+        2,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3001",
+      "name": "Brick 2 x 4",
+      "color_id": 71,
+      "color_name": "Light Bluish Gray",
+      "color_hex": "#A0A5A9",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        4,
+        2,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3001",
+      "name": "Brick 2 x 4",
+      "color_id": 321,
+      "color_name": "Dark Azure",
+      "color_hex": "#078BC9",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        4,
+        2,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3001",
+      "name": "Brick 2 x 4",
+      "color_id": 27,
+      "color_name": "Lime",
+      "color_hex": "#BBE90B",
+      "is_trans": false,
+      "quantity": 6,
+      "dims": [
+        4,
+        2,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3001",
+      "name": "Brick 2 x 4",
+      "color_id": 29,
+      "color_name": "Bright Pink",
+      "color_hex": "#E4ADC8",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        4,
+        2,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3001",
+      "name": "Brick 2 x 4",
+      "color_id": 4,
+      "color_name": "Red",
+      "color_hex": "#C91A09",
+      "is_trans": false,
+      "quantity": 8,
+      "dims": [
+        4,
+        2,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3001",
+      "name": "Brick 2 x 4",
+      "color_id": 72,
+      "color_name": "Dark Bluish Gray",
+      "color_hex": "#6C6E68",
+      "is_trans": false,
+      "quantity": 3,
+      "dims": [
+        4,
+        2,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3001",
+      "name": "Brick 2 x 4",
+      "color_id": 322,
+      "color_name": "Medium Azure",
+      "color_hex": "#36AEBF",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        4,
+        2,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3001",
+      "name": "Brick 2 x 4",
+      "color_id": 14,
+      "color_name": "Yellow",
+      "color_hex": "#F2CD37",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        4,
+        2,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3001",
+      "name": "Brick 2 x 4",
+      "color_id": 191,
+      "color_name": "Bright Light Orange",
+      "color_hex": "#F8BB3D",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        4,
+        2,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3002",
+      "name": "Brick 2 x 3",
+      "color_id": 1,
+      "color_name": "Blue",
+      "color_hex": "#0055BF",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        3,
+        2,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3002",
+      "name": "Brick 2 x 3",
+      "color_id": 70,
+      "color_name": "Reddish Brown",
+      "color_hex": "#582A12",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        3,
+        2,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3002",
+      "name": "Brick 2 x 3",
+      "color_id": 0,
+      "color_name": "Black",
+      "color_hex": "#05131D",
+      "is_trans": false,
+      "quantity": 8,
+      "dims": [
+        3,
+        2,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3002",
+      "name": "Brick 2 x 3",
+      "color_id": 27,
+      "color_name": "Lime",
+      "color_hex": "#BBE90B",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        3,
+        2,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3003",
+      "name": "Brick 2 x 2",
+      "color_id": 4,
+      "color_name": "Red",
+      "color_hex": "#C91A09",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        2,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3003",
+      "name": "Brick 2 x 2",
+      "color_id": 25,
+      "color_name": "Orange",
+      "color_hex": "#FE8A18",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        2,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3003",
+      "name": "Brick 2 x 2",
+      "color_id": 1,
+      "color_name": "Blue",
+      "color_hex": "#0055BF",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        2,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3003",
+      "name": "Brick 2 x 2",
+      "color_id": 5,
+      "color_name": "Dark Pink",
+      "color_hex": "#C870A0",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        2,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3003",
+      "name": "Brick 2 x 2",
+      "color_id": 14,
+      "color_name": "Yellow",
+      "color_hex": "#F2CD37",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        2,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3003",
+      "name": "Brick 2 x 2",
+      "color_id": 322,
+      "color_name": "Medium Azure",
+      "color_hex": "#36AEBF",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        2,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3003",
+      "name": "Brick 2 x 2",
+      "color_id": 2,
+      "color_name": "Green",
+      "color_hex": "#237841",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        2,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3003",
+      "name": "Brick 2 x 2",
+      "color_id": 27,
+      "color_name": "Lime",
+      "color_hex": "#BBE90B",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        2,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3003",
+      "name": "Brick 2 x 2",
+      "color_id": 85,
+      "color_name": "Dark Purple",
+      "color_hex": "#3F3691",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        2,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3003",
+      "name": "Brick 2 x 2",
+      "color_id": 29,
+      "color_name": "Bright Pink",
+      "color_hex": "#E4ADC8",
+      "is_trans": false,
+      "quantity": 8,
+      "dims": [
+        2,
+        2,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3003",
+      "name": "Brick 2 x 2",
+      "color_id": 28,
+      "color_name": "Dark Tan",
+      "color_hex": "#958A73",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        2,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3003",
+      "name": "Brick 2 x 2",
+      "color_id": 320,
+      "color_name": "Dark Red",
+      "color_hex": "#720E0F",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        2,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3003",
+      "name": "Brick 2 x 2",
+      "color_id": 84,
+      "color_name": "Medium Nougat",
+      "color_hex": "#AA7D55",
+      "is_trans": false,
+      "quantity": 8,
+      "dims": [
+        2,
+        2,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3004",
+      "name": "Brick 1 x 2",
+      "color_id": 72,
+      "color_name": "Dark Bluish Gray",
+      "color_hex": "#6C6E68",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        1,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3004",
+      "name": "Brick 1 x 2",
+      "color_id": 272,
+      "color_name": "Dark Blue",
+      "color_hex": "#0A3463",
+      "is_trans": false,
+      "quantity": 16,
+      "dims": [
+        2,
+        1,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3004",
+      "name": "Brick 1 x 2",
+      "color_id": 320,
+      "color_name": "Dark Red",
+      "color_hex": "#720E0F",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        1,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3004",
+      "name": "Brick 1 x 2",
+      "color_id": 0,
+      "color_name": "Black",
+      "color_hex": "#05131D",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        1,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3004",
+      "name": "Brick 1 x 2",
+      "color_id": 84,
+      "color_name": "Medium Nougat",
+      "color_hex": "#AA7D55",
+      "is_trans": false,
+      "quantity": 8,
+      "dims": [
+        2,
+        1,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3004",
+      "name": "Brick 1 x 2",
+      "color_id": 158,
+      "color_name": "Yellowish Green",
+      "color_hex": "#DFEEA5",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        1,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3004",
+      "name": "Brick 1 x 2",
+      "color_id": 19,
+      "color_name": "Tan",
+      "color_hex": "#E4CD9E",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        1,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3004",
+      "name": "Brick 1 x 2",
+      "color_id": 15,
+      "color_name": "White",
+      "color_hex": "#FFFFFF",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        1,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3004",
+      "name": "Brick 1 x 2",
+      "color_id": 288,
+      "color_name": "Dark Green",
+      "color_hex": "#184632",
+      "is_trans": false,
+      "quantity": 8,
+      "dims": [
+        2,
+        1,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3004",
+      "name": "Brick 1 x 2",
+      "color_id": 4,
+      "color_name": "Red",
+      "color_hex": "#C91A09",
+      "is_trans": false,
+      "quantity": 8,
+      "dims": [
+        2,
+        1,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3004",
+      "name": "Brick 1 x 2",
+      "color_id": 29,
+      "color_name": "Bright Pink",
+      "color_hex": "#E4ADC8",
+      "is_trans": false,
+      "quantity": 8,
+      "dims": [
+        2,
+        1,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3004",
+      "name": "Brick 1 x 2",
+      "color_id": 322,
+      "color_name": "Medium Azure",
+      "color_hex": "#36AEBF",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        1,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3004",
+      "name": "Brick 1 x 2",
+      "color_id": 10,
+      "color_name": "Bright Green",
+      "color_hex": "#4B9F4A",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        1,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3004",
+      "name": "Brick 1 x 2",
+      "color_id": 25,
+      "color_name": "Orange",
+      "color_hex": "#FE8A18",
+      "is_trans": false,
+      "quantity": 12,
+      "dims": [
+        2,
+        1,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3004",
+      "name": "Brick 1 x 2",
+      "color_id": 27,
+      "color_name": "Lime",
+      "color_hex": "#BBE90B",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        1,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3004",
+      "name": "Brick 1 x 2",
+      "color_id": 226,
+      "color_name": "Bright Light Yellow",
+      "color_hex": "#FFF03A",
+      "is_trans": false,
+      "quantity": 8,
+      "dims": [
+        2,
+        1,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3004",
+      "name": "Brick 1 x 2",
+      "color_id": 321,
+      "color_name": "Dark Azure",
+      "color_hex": "#078BC9",
+      "is_trans": false,
+      "quantity": 8,
+      "dims": [
+        2,
+        1,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3004",
+      "name": "Brick 1 x 2",
+      "color_id": 71,
+      "color_name": "Light Bluish Gray",
+      "color_hex": "#A0A5A9",
+      "is_trans": false,
+      "quantity": 8,
+      "dims": [
+        2,
+        1,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "30044",
+      "name": "Window 1 x 2 x 2 2/3 with Rounded Top",
+      "color_id": 70,
+      "color_name": "Reddish Brown",
+      "color_hex": "#582A12",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "30046",
+      "name": "Window 1 x 2 x 2 2/3 Pane Lattice Diamond with Rounded Top",
+      "color_id": 0,
+      "color_name": "Black",
+      "color_hex": "#05131D",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "3005",
+      "name": "Brick 1 x 1",
+      "color_id": 26,
+      "color_name": "Magenta",
+      "color_hex": "#923978",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        1,
+        1,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3005",
+      "name": "Brick 1 x 1",
+      "color_id": 15,
+      "color_name": "White",
+      "color_hex": "#FFFFFF",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        1,
+        1,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3005",
+      "name": "Brick 1 x 1",
+      "color_id": 320,
+      "color_name": "Dark Red",
+      "color_hex": "#720E0F",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        1,
+        1,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3005",
+      "name": "Brick 1 x 1",
+      "color_id": 14,
+      "color_name": "Yellow",
+      "color_hex": "#F2CD37",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        1,
+        1,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3005",
+      "name": "Brick 1 x 1",
+      "color_id": 71,
+      "color_name": "Light Bluish Gray",
+      "color_hex": "#A0A5A9",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        1,
+        1,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3005",
+      "name": "Brick 1 x 1",
+      "color_id": 27,
+      "color_name": "Lime",
+      "color_hex": "#BBE90B",
+      "is_trans": false,
+      "quantity": 8,
+      "dims": [
+        1,
+        1,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3005",
+      "name": "Brick 1 x 1",
+      "color_id": 84,
+      "color_name": "Medium Nougat",
+      "color_hex": "#AA7D55",
+      "is_trans": false,
+      "quantity": 8,
+      "dims": [
+        1,
+        1,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3005",
+      "name": "Brick 1 x 1",
+      "color_id": 29,
+      "color_name": "Bright Pink",
+      "color_hex": "#E4ADC8",
+      "is_trans": false,
+      "quantity": 6,
+      "dims": [
+        1,
+        1,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3005",
+      "name": "Brick 1 x 1",
+      "color_id": 30,
+      "color_name": "Medium Lavender",
+      "color_hex": "#AC78BA",
+      "is_trans": false,
+      "quantity": 6,
+      "dims": [
+        1,
+        1,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3009",
+      "name": "Brick 1 x 6",
+      "color_id": 484,
+      "color_name": "Dark Orange",
+      "color_hex": "#A95500",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": [
+        6,
+        1,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3009",
+      "name": "Brick 1 x 6",
+      "color_id": 4,
+      "color_name": "Red",
+      "color_hex": "#C91A09",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": [
+        6,
+        1,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3010",
+      "name": "Brick 1 x 4",
+      "color_id": 71,
+      "color_name": "Light Bluish Gray",
+      "color_hex": "#A0A5A9",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        4,
+        1,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3010",
+      "name": "Brick 1 x 4",
+      "color_id": 25,
+      "color_name": "Orange",
+      "color_hex": "#FE8A18",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        4,
+        1,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3010",
+      "name": "Brick 1 x 4",
+      "color_id": 226,
+      "color_name": "Bright Light Yellow",
+      "color_hex": "#FFF03A",
+      "is_trans": false,
+      "quantity": 8,
+      "dims": [
+        4,
+        1,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3010",
+      "name": "Brick 1 x 4",
+      "color_id": 70,
+      "color_name": "Reddish Brown",
+      "color_hex": "#582A12",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        4,
+        1,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3010",
+      "name": "Brick 1 x 4",
+      "color_id": 29,
+      "color_name": "Bright Pink",
+      "color_hex": "#E4ADC8",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        4,
+        1,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3010",
+      "name": "Brick 1 x 4",
+      "color_id": 322,
+      "color_name": "Medium Azure",
+      "color_hex": "#36AEBF",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        4,
+        1,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "30136",
+      "name": "Brick Special 1 x 2 Palisade [aka Log]",
+      "color_id": 0,
+      "color_name": "Black",
+      "color_hex": "#05131D",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        1,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "30136",
+      "name": "Brick Special 1 x 2 Palisade [aka Log]",
+      "color_id": 484,
+      "color_name": "Dark Orange",
+      "color_hex": "#A95500",
+      "is_trans": false,
+      "quantity": 8,
+      "dims": [
+        2,
+        1,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "30151b",
+      "name": "Brick Round 2 x 2 x 1 2/3 Dome Top, Hollow Stud",
+      "color_id": 47,
+      "color_name": "Trans-Clear",
+      "color_hex": "#FCFCFC",
+      "is_trans": true,
+      "quantity": 1,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "30165",
+      "name": "Brick Curved 2 x 2, Two Top Studs",
+      "color_id": 4,
+      "color_name": "Red",
+      "color_hex": "#C91A09",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "3020",
+      "name": "Plate 2 x 4",
+      "color_id": 322,
+      "color_name": "Medium Azure",
+      "color_hex": "#36AEBF",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        4,
+        2,
+        1
+      ],
+      "category": "plate",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3020",
+      "name": "Plate 2 x 4",
+      "color_id": 19,
+      "color_name": "Tan",
+      "color_hex": "#E4CD9E",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": [
+        4,
+        2,
+        1
+      ],
+      "category": "plate",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3021",
+      "name": "Plate 2 x 3",
+      "color_id": 2,
+      "color_name": "Green",
+      "color_hex": "#237841",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": [
+        3,
+        2,
+        1
+      ],
+      "category": "plate",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3022",
+      "name": "Plate 2 x 2",
+      "color_id": 19,
+      "color_name": "Tan",
+      "color_hex": "#E4CD9E",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": [
+        2,
+        2,
+        1
+      ],
+      "category": "plate",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3023",
+      "name": "Plate 1 x 2",
+      "color_id": 19,
+      "color_name": "Tan",
+      "color_hex": "#E4CD9E",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        1,
+        1
+      ],
+      "category": "plate",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3023",
+      "name": "Plate 1 x 2",
+      "color_id": 25,
+      "color_name": "Orange",
+      "color_hex": "#FE8A18",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": [
+        2,
+        1,
+        1
+      ],
+      "category": "plate",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3023",
+      "name": "Plate 1 x 2",
+      "color_id": 321,
+      "color_name": "Dark Azure",
+      "color_hex": "#078BC9",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        1,
+        1
+      ],
+      "category": "plate",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3028",
+      "name": "Plate 6 x 12",
+      "color_id": 10,
+      "color_name": "Bright Green",
+      "color_hex": "#4B9F4A",
+      "is_trans": false,
+      "quantity": 1,
+      "dims": [
+        12,
+        6,
+        1
+      ],
+      "category": "plate",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3029",
+      "name": "Plate 4 x 12",
+      "color_id": 72,
+      "color_name": "Dark Bluish Gray",
+      "color_hex": "#6C6E68",
+      "is_trans": false,
+      "quantity": 1,
+      "dims": [
+        12,
+        4,
+        1
+      ],
+      "category": "plate",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3031",
+      "name": "Plate 4 x 4",
+      "color_id": 1,
+      "color_name": "Blue",
+      "color_hex": "#0055BF",
+      "is_trans": false,
+      "quantity": 3,
+      "dims": [
+        4,
+        4,
+        1
+      ],
+      "category": "plate",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3031",
+      "name": "Plate 4 x 4",
+      "color_id": 10,
+      "color_name": "Bright Green",
+      "color_hex": "#4B9F4A",
+      "is_trans": false,
+      "quantity": 1,
+      "dims": [
+        4,
+        4,
+        1
+      ],
+      "category": "plate",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3032",
+      "name": "Plate 4 x 6",
+      "color_id": 14,
+      "color_name": "Yellow",
+      "color_hex": "#F2CD37",
+      "is_trans": false,
+      "quantity": 1,
+      "dims": [
+        6,
+        4,
+        1
+      ],
+      "category": "plate",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3034",
+      "name": "Plate 2 x 8",
+      "color_id": 71,
+      "color_name": "Light Bluish Gray",
+      "color_hex": "#A0A5A9",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": [
+        8,
+        2,
+        1
+      ],
+      "category": "plate",
+      "solver_usable": true
+    },
+    {
+      "part_num": "30367c",
+      "name": "Brick Round 2 x 2 Dome Top, Hollow Stud",
+      "color_id": 15,
+      "color_name": "White",
+      "color_hex": "#FFFFFF",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "3037",
+      "name": "Brick Sloped 45\u00b0 2 x 4",
+      "color_id": 26,
+      "color_name": "Magenta",
+      "color_hex": "#923978",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        4,
+        2,
+        3
+      ],
+      "category": "slope",
+      "solver_usable": false
+    },
+    {
+      "part_num": "3037",
+      "name": "Brick Sloped 45\u00b0 2 x 4",
+      "color_id": 14,
+      "color_name": "Yellow",
+      "color_hex": "#F2CD37",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        4,
+        2,
+        3
+      ],
+      "category": "slope",
+      "solver_usable": false
+    },
+    {
+      "part_num": "30387",
+      "name": "Hinge Brick 1 x 4 Locking with 1 Finger Vertical End and 2 Fingers Vertical End, 9 Teeth",
+      "color_id": 14,
+      "color_name": "Yellow",
+      "color_hex": "#F2CD37",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "3039",
+      "name": "Brick Sloped 45\u00b0 2 x 2",
+      "color_id": 1,
+      "color_name": "Blue",
+      "color_hex": "#0055BF",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        2,
+        3
+      ],
+      "category": "slope",
+      "solver_usable": false
+    },
+    {
+      "part_num": "3039",
+      "name": "Brick Sloped 45\u00b0 2 x 2",
+      "color_id": 30,
+      "color_name": "Medium Lavender",
+      "color_hex": "#AC78BA",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        2,
+        3
+      ],
+      "category": "slope",
+      "solver_usable": false
+    },
+    {
+      "part_num": "3039",
+      "name": "Brick Sloped 45\u00b0 2 x 2",
+      "color_id": 47,
+      "color_name": "Trans-Clear",
+      "color_hex": "#FCFCFC",
+      "is_trans": true,
+      "quantity": 2,
+      "dims": [
+        2,
+        2,
+        3
+      ],
+      "category": "slope",
+      "solver_usable": false
+    },
+    {
+      "part_num": "3039",
+      "name": "Brick Sloped 45\u00b0 2 x 2",
+      "color_id": 27,
+      "color_name": "Lime",
+      "color_hex": "#BBE90B",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        2,
+        3
+      ],
+      "category": "slope",
+      "solver_usable": false
+    },
+    {
+      "part_num": "3039",
+      "name": "Brick Sloped 45\u00b0 2 x 2",
+      "color_id": 191,
+      "color_name": "Bright Light Orange",
+      "color_hex": "#F8BB3D",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        2,
+        3
+      ],
+      "category": "slope",
+      "solver_usable": false
+    },
+    {
+      "part_num": "3039",
+      "name": "Brick Sloped 45\u00b0 2 x 2",
+      "color_id": 2,
+      "color_name": "Green",
+      "color_hex": "#237841",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        2,
+        3
+      ],
+      "category": "slope",
+      "solver_usable": false
+    },
+    {
+      "part_num": "3039",
+      "name": "Brick Sloped 45\u00b0 2 x 2",
+      "color_id": 26,
+      "color_name": "Magenta",
+      "color_hex": "#923978",
+      "is_trans": false,
+      "quantity": 8,
+      "dims": [
+        2,
+        2,
+        3
+      ],
+      "category": "slope",
+      "solver_usable": false
+    },
+    {
+      "part_num": "3040b",
+      "name": "Brick Sloped 45\u00b0 2 x 1 with Bottom Pin",
+      "color_id": 26,
+      "color_name": "Magenta",
+      "color_hex": "#923978",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        1,
+        3
+      ],
+      "category": "slope",
+      "solver_usable": false
+    },
+    {
+      "part_num": "3040b",
+      "name": "Brick Sloped 45\u00b0 2 x 1 with Bottom Pin",
+      "color_id": 0,
+      "color_name": "Black",
+      "color_hex": "#05131D",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        1,
+        3
+      ],
+      "category": "slope",
+      "solver_usable": false
+    },
+    {
+      "part_num": "3040b",
+      "name": "Brick Sloped 45\u00b0 2 x 1 with Bottom Pin",
+      "color_id": 84,
+      "color_name": "Medium Nougat",
+      "color_hex": "#AA7D55",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": [
+        2,
+        1,
+        3
+      ],
+      "category": "slope",
+      "solver_usable": false
+    },
+    {
+      "part_num": "3040b",
+      "name": "Brick Sloped 45\u00b0 2 x 1 with Bottom Pin",
+      "color_id": 322,
+      "color_name": "Medium Azure",
+      "color_hex": "#36AEBF",
+      "is_trans": false,
+      "quantity": 8,
+      "dims": [
+        2,
+        1,
+        3
+      ],
+      "category": "slope",
+      "solver_usable": false
+    },
+    {
+      "part_num": "3040b",
+      "name": "Brick Sloped 45\u00b0 2 x 1 with Bottom Pin",
+      "color_id": 2,
+      "color_name": "Green",
+      "color_hex": "#237841",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        1,
+        3
+      ],
+      "category": "slope",
+      "solver_usable": false
+    },
+    {
+      "part_num": "3040b",
+      "name": "Brick Sloped 45\u00b0 2 x 1 with Bottom Pin",
+      "color_id": 15,
+      "color_name": "White",
+      "color_hex": "#FFFFFF",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": [
+        2,
+        1,
+        3
+      ],
+      "category": "slope",
+      "solver_usable": false
+    },
+    {
+      "part_num": "3040b",
+      "name": "Brick Sloped 45\u00b0 2 x 1 with Bottom Pin",
+      "color_id": 19,
+      "color_name": "Tan",
+      "color_hex": "#E4CD9E",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        1,
+        3
+      ],
+      "category": "slope",
+      "solver_usable": false
+    },
+    {
+      "part_num": "3040b",
+      "name": "Brick Sloped 45\u00b0 2 x 1 with Bottom Pin",
+      "color_id": 70,
+      "color_name": "Reddish Brown",
+      "color_hex": "#582A12",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": [
+        2,
+        1,
+        3
+      ],
+      "category": "slope",
+      "solver_usable": false
+    },
+    {
+      "part_num": "30414",
+      "name": "Brick Special 1 x 4 with 4 Studs on One Side",
+      "color_id": 19,
+      "color_name": "Tan",
+      "color_hex": "#E4CD9E",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "30414",
+      "name": "Brick Special 1 x 4 with 4 Studs on One Side",
+      "color_id": 1,
+      "color_name": "Blue",
+      "color_hex": "#0055BF",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "3045",
+      "name": "Brick Sloped 45\u00b0 2 x 2 Double Convex",
+      "color_id": 322,
+      "color_name": "Medium Azure",
+      "color_hex": "#36AEBF",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "3062b",
+      "name": "Brick Round 1 x 1 Open Stud",
+      "color_id": 484,
+      "color_name": "Dark Orange",
+      "color_hex": "#A95500",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        1,
+        1,
+        3
+      ],
+      "category": "brick_round",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3062b",
+      "name": "Brick Round 1 x 1 Open Stud",
+      "color_id": 70,
+      "color_name": "Reddish Brown",
+      "color_hex": "#582A12",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": [
+        1,
+        1,
+        3
+      ],
+      "category": "brick_round",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3065",
+      "name": "Brick 1 x 2 without Bottom Tube",
+      "color_id": 47,
+      "color_name": "Trans-Clear",
+      "color_hex": "#FCFCFC",
+      "is_trans": true,
+      "quantity": 2,
+      "dims": [
+        2,
+        1,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3068b",
+      "name": "Tile 2 x 2 with Groove",
+      "color_id": 28,
+      "color_name": "Dark Tan",
+      "color_hex": "#958A73",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        2,
+        1
+      ],
+      "category": "tile",
+      "solver_usable": false
+    },
+    {
+      "part_num": "3068b",
+      "name": "Tile 2 x 2 with Groove",
+      "color_id": 27,
+      "color_name": "Lime",
+      "color_hex": "#BBE90B",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        2,
+        1
+      ],
+      "category": "tile",
+      "solver_usable": false
+    },
+    {
+      "part_num": "3069b",
+      "name": "Tile 1 x 2 with Groove",
+      "color_id": 15,
+      "color_name": "White",
+      "color_hex": "#FFFFFF",
+      "is_trans": false,
+      "quantity": 3,
+      "dims": [
+        2,
+        1,
+        1
+      ],
+      "category": "tile",
+      "solver_usable": false
+    },
+    {
+      "part_num": "3245c",
+      "name": "Brick 1 x 2 x 2 with Inside Stud Holder",
+      "color_id": 71,
+      "color_name": "Light Bluish Gray",
+      "color_hex": "#A0A5A9",
+      "is_trans": false,
+      "quantity": 8,
+      "dims": [
+        2,
+        1,
+        6
+      ],
+      "category": "brick_tall",
+      "solver_usable": true
+    },
+    {
+      "part_num": "33291",
+      "name": "Plant, Flower, Plate Round 1 x 1 with 4 Petals",
+      "color_id": 191,
+      "color_name": "Bright Light Orange",
+      "color_hex": "#F8BB3D",
+      "is_trans": false,
+      "quantity": 3,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "33291",
+      "name": "Plant, Flower, Plate Round 1 x 1 with 4 Petals",
+      "color_id": 10,
+      "color_name": "Bright Green",
+      "color_hex": "#4B9F4A",
+      "is_trans": false,
+      "quantity": 3,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "33291",
+      "name": "Plant, Flower, Plate Round 1 x 1 with 4 Petals",
+      "color_id": 5,
+      "color_name": "Dark Pink",
+      "color_hex": "#C870A0",
+      "is_trans": false,
+      "quantity": 3,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "3460",
+      "name": "Plate 1 x 8",
+      "color_id": 322,
+      "color_name": "Medium Azure",
+      "color_hex": "#36AEBF",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": [
+        8,
+        1,
+        1
+      ],
+      "category": "plate",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3622",
+      "name": "Brick 1 x 3",
+      "color_id": 19,
+      "color_name": "Tan",
+      "color_hex": "#E4CD9E",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        3,
+        1,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3659",
+      "name": "Brick Arch 1 x 4",
+      "color_id": 4,
+      "color_name": "Red",
+      "color_hex": "#C91A09",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "3660",
+      "name": "Brick Sloped Inverted 45\u00b0 2 x 2 [Ovoid Bottom Pin, Bar-sized Stud Holes]",
+      "color_id": 322,
+      "color_name": "Medium Azure",
+      "color_hex": "#36AEBF",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        2,
+        3
+      ],
+      "category": "slope_inv",
+      "solver_usable": false
+    },
+    {
+      "part_num": "3660",
+      "name": "Brick Sloped Inverted 45\u00b0 2 x 2 [Ovoid Bottom Pin, Bar-sized Stud Holes]",
+      "color_id": 19,
+      "color_name": "Tan",
+      "color_hex": "#E4CD9E",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": [
+        2,
+        2,
+        3
+      ],
+      "category": "slope_inv",
+      "solver_usable": false
+    },
+    {
+      "part_num": "3660",
+      "name": "Brick Sloped Inverted 45\u00b0 2 x 2 [Ovoid Bottom Pin, Bar-sized Stud Holes]",
+      "color_id": 27,
+      "color_name": "Lime",
+      "color_hex": "#BBE90B",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        2,
+        3
+      ],
+      "category": "slope_inv",
+      "solver_usable": false
+    },
+    {
+      "part_num": "3660",
+      "name": "Brick Sloped Inverted 45\u00b0 2 x 2 [Ovoid Bottom Pin, Bar-sized Stud Holes]",
+      "color_id": 70,
+      "color_name": "Reddish Brown",
+      "color_hex": "#582A12",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        2,
+        3
+      ],
+      "category": "slope_inv",
+      "solver_usable": false
+    },
+    {
+      "part_num": "3665",
+      "name": "Brick Sloped Inverted 45\u00b0 2 x 1",
+      "color_id": 322,
+      "color_name": "Medium Azure",
+      "color_hex": "#36AEBF",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        1,
+        3
+      ],
+      "category": "slope_inv",
+      "solver_usable": false
+    },
+    {
+      "part_num": "3666",
+      "name": "Plate 1 x 6",
+      "color_id": 322,
+      "color_name": "Medium Azure",
+      "color_hex": "#36AEBF",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": [
+        6,
+        1,
+        1
+      ],
+      "category": "plate",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3676",
+      "name": "Brick Sloped Inverted 45\u00b0 2 x 2 Double Convex",
+      "color_id": 72,
+      "color_name": "Dark Bluish Gray",
+      "color_hex": "#6C6E68",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "3679",
+      "name": "Turntable 2 x 2 Plate - Top",
+      "color_id": 71,
+      "color_name": "Light Bluish Gray",
+      "color_hex": "#A0A5A9",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "3680",
+      "name": "Turntable 2 x 2 Plate, Base",
+      "color_id": 1,
+      "color_name": "Blue",
+      "color_hex": "#0055BF",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "3710",
+      "name": "Plate 1 x 4",
+      "color_id": 1,
+      "color_name": "Blue",
+      "color_hex": "#0055BF",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        4,
+        1,
+        1
+      ],
+      "category": "plate",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3710",
+      "name": "Plate 1 x 4",
+      "color_id": 25,
+      "color_name": "Orange",
+      "color_hex": "#FE8A18",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": [
+        4,
+        1,
+        1
+      ],
+      "category": "plate",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3710",
+      "name": "Plate 1 x 4",
+      "color_id": 26,
+      "color_name": "Magenta",
+      "color_hex": "#923978",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": [
+        4,
+        1,
+        1
+      ],
+      "category": "plate",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3710",
+      "name": "Plate 1 x 4",
+      "color_id": 19,
+      "color_name": "Tan",
+      "color_hex": "#E4CD9E",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": [
+        4,
+        1,
+        1
+      ],
+      "category": "plate",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3795",
+      "name": "Plate 2 x 6",
+      "color_id": 70,
+      "color_name": "Reddish Brown",
+      "color_hex": "#582A12",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": [
+        6,
+        2,
+        1
+      ],
+      "category": "plate",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3941",
+      "name": "Brick Round 2 x 2 with Axle Hole",
+      "color_id": 47,
+      "color_name": "Trans-Clear",
+      "color_hex": "#FCFCFC",
+      "is_trans": true,
+      "quantity": 2,
+      "dims": [
+        2,
+        2,
+        3
+      ],
+      "category": "brick_round",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3941",
+      "name": "Brick Round 2 x 2 with Axle Hole",
+      "color_id": 182,
+      "color_name": "Trans-Orange",
+      "color_hex": "#F08F1C",
+      "is_trans": true,
+      "quantity": 2,
+      "dims": [
+        2,
+        2,
+        3
+      ],
+      "category": "brick_round",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3941",
+      "name": "Brick Round 2 x 2 with Axle Hole",
+      "color_id": 85,
+      "color_name": "Dark Purple",
+      "color_hex": "#3F3691",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        2,
+        3
+      ],
+      "category": "brick_round",
+      "solver_usable": true
+    },
+    {
+      "part_num": "3942c",
+      "name": "Cone 2 x 2 x 2, Open Stud",
+      "color_id": 1,
+      "color_name": "Blue",
+      "color_hex": "#0055BF",
+      "is_trans": false,
+      "quantity": 1,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "3957b",
+      "name": "Antenna 1 x 4 with Flat Top",
+      "color_id": 1,
+      "color_name": "Blue",
+      "color_hex": "#0055BF",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "3957b",
+      "name": "Antenna 1 x 4 with Flat Top",
+      "color_id": 71,
+      "color_name": "Light Bluish Gray",
+      "color_hex": "#A0A5A9",
+      "is_trans": false,
+      "quantity": 1,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "4070",
+      "name": "Brick Special 1 x 1 with Headlight",
+      "color_id": 2,
+      "color_name": "Green",
+      "color_hex": "#237841",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "4081b",
+      "name": "Plate Special 1 x 1 with Clip Light, Bar Hole [Thick Ring]",
+      "color_id": 1,
+      "color_name": "Blue",
+      "color_hex": "#0055BF",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "4287c",
+      "name": "Brick Sloped Inverted 33\u00b0 3 x 1 with Internal Stopper and No Front Stud Connection",
+      "color_id": 2,
+      "color_name": "Green",
+      "color_hex": "#237841",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "44728",
+      "name": "Bracket 1 x 2 - 2 x 2",
+      "color_id": 15,
+      "color_name": "White",
+      "color_hex": "#FFFFFF",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "4727",
+      "name": "Plant, Flower 2 x 2 Leaves - Angular",
+      "color_id": 10,
+      "color_name": "Bright Green",
+      "color_hex": "#4B9F4A",
+      "is_trans": false,
+      "quantity": 3,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "47905",
+      "name": "Brick Special 1 x 1 with Studs on 2 Sides",
+      "color_id": 0,
+      "color_name": "Black",
+      "color_hex": "#05131D",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "47905",
+      "name": "Brick Special 1 x 1 with Studs on 2 Sides",
+      "color_id": 4,
+      "color_name": "Red",
+      "color_hex": "#C91A09",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "50950",
+      "name": "Brick Curved 3 x 1 No Studs",
+      "color_id": 19,
+      "color_name": "Tan",
+      "color_hex": "#E4CD9E",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "50950",
+      "name": "Brick Curved 3 x 1 No Studs",
+      "color_id": 322,
+      "color_name": "Medium Azure",
+      "color_hex": "#36AEBF",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "54200",
+      "name": "Brick Sloped 30\u00b0 1 x 1 x 2/3 (Cheese Slope)",
+      "color_id": 5,
+      "color_name": "Dark Pink",
+      "color_hex": "#C870A0",
+      "is_trans": false,
+      "quantity": 3,
+      "dims": [
+        1,
+        1,
+        2
+      ],
+      "category": "slope_low",
+      "solver_usable": false
+    },
+    {
+      "part_num": "54200",
+      "name": "Brick Sloped 30\u00b0 1 x 1 x 2/3 (Cheese Slope)",
+      "color_id": 322,
+      "color_name": "Medium Azure",
+      "color_hex": "#36AEBF",
+      "is_trans": false,
+      "quantity": 3,
+      "dims": [
+        1,
+        1,
+        2
+      ],
+      "category": "slope_low",
+      "solver_usable": false
+    },
+    {
+      "part_num": "54200",
+      "name": "Brick Sloped 30\u00b0 1 x 1 x 2/3 (Cheese Slope)",
+      "color_id": 4,
+      "color_name": "Red",
+      "color_hex": "#C91A09",
+      "is_trans": false,
+      "quantity": 3,
+      "dims": [
+        1,
+        1,
+        2
+      ],
+      "category": "slope_low",
+      "solver_usable": false
+    },
+    {
+      "part_num": "54200",
+      "name": "Brick Sloped 30\u00b0 1 x 1 x 2/3 (Cheese Slope)",
+      "color_id": 36,
+      "color_name": "Trans-Red",
+      "color_hex": "#C91A09",
+      "is_trans": true,
+      "quantity": 3,
+      "dims": [
+        1,
+        1,
+        2
+      ],
+      "category": "slope_low",
+      "solver_usable": false
+    },
+    {
+      "part_num": "55981",
+      "name": "Wheel 18 x 14 with Pin Hole, Fake Bolts and Shallow Spokes",
+      "color_id": 0,
+      "color_name": "Black",
+      "color_hex": "#05131D",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "58090",
+      "name": "Tyre 30.4 x 14 VR Solid",
+      "color_id": 0,
+      "color_name": "Black",
+      "color_hex": "#05131D",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "59900",
+      "name": "Cone 1 x 1 [Top Groove]",
+      "color_id": 182,
+      "color_name": "Trans-Orange",
+      "color_hex": "#F08F1C",
+      "is_trans": true,
+      "quantity": 3,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "6014b",
+      "name": "Wheel 11 x 12 with Hole Notched for Wheels Holder Pin",
+      "color_id": 14,
+      "color_name": "Yellow",
+      "color_hex": "#F2CD37",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "60471",
+      "name": "Hinge Plate 1 x 2 Locking with 2 Fingers on Side, 9 Teeth",
+      "color_id": 0,
+      "color_name": "Black",
+      "color_hex": "#05131D",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "60479",
+      "name": "Plate 1 x 12",
+      "color_id": 14,
+      "color_name": "Yellow",
+      "color_hex": "#F2CD37",
+      "is_trans": false,
+      "quantity": 1,
+      "dims": [
+        12,
+        1,
+        1
+      ],
+      "category": "plate",
+      "solver_usable": true
+    },
+    {
+      "part_num": "60481",
+      "name": "Brick Sloped 65\u00b0 2 x 1 x 2",
+      "color_id": 4,
+      "color_name": "Red",
+      "color_hex": "#C91A09",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        1,
+        6
+      ],
+      "category": "slope_tall",
+      "solver_usable": false
+    },
+    {
+      "part_num": "60481",
+      "name": "Brick Sloped 65\u00b0 2 x 1 x 2",
+      "color_id": 85,
+      "color_name": "Dark Purple",
+      "color_hex": "#3F3691",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        1,
+        6
+      ],
+      "category": "slope_tall",
+      "solver_usable": false
+    },
+    {
+      "part_num": "60481",
+      "name": "Brick Sloped 65\u00b0 2 x 1 x 2",
+      "color_id": 15,
+      "color_name": "White",
+      "color_hex": "#FFFFFF",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        1,
+        6
+      ],
+      "category": "slope_tall",
+      "solver_usable": false
+    },
+    {
+      "part_num": "60481",
+      "name": "Brick Sloped 65\u00b0 2 x 1 x 2",
+      "color_id": 288,
+      "color_name": "Dark Green",
+      "color_hex": "#184632",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        1,
+        6
+      ],
+      "category": "slope_tall",
+      "solver_usable": false
+    },
+    {
+      "part_num": "60592",
+      "name": "Window 1 x 2 x 2 Flat Front",
+      "color_id": 0,
+      "color_name": "Black",
+      "color_hex": "#05131D",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "60592",
+      "name": "Window 1 x 2 x 2 Flat Front",
+      "color_id": 15,
+      "color_name": "White",
+      "color_hex": "#FFFFFF",
+      "is_trans": false,
+      "quantity": 3,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "60593",
+      "name": "Window 1 x 2 x 3 Flat Front",
+      "color_id": 19,
+      "color_name": "Tan",
+      "color_hex": "#E4CD9E",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "60596",
+      "name": "Door Frame 1 x 4 x 6 Type 2",
+      "color_id": 0,
+      "color_name": "Black",
+      "color_hex": "#05131D",
+      "is_trans": false,
+      "quantity": 1,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "60598",
+      "name": "Window 2 x 4 x 3 Frame with Hollow Studs",
+      "color_id": 15,
+      "color_name": "White",
+      "color_hex": "#FFFFFF",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "60598",
+      "name": "Window 2 x 4 x 3 Frame with Hollow Studs",
+      "color_id": 4,
+      "color_name": "Red",
+      "color_hex": "#C91A09",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "60599",
+      "name": "Door Frame 2 x 4 x 6",
+      "color_id": 15,
+      "color_name": "White",
+      "color_hex": "#FFFFFF",
+      "is_trans": false,
+      "quantity": 1,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "60601",
+      "name": "Glass for Window 1 x 2 x 2 Flat",
+      "color_id": 47,
+      "color_name": "Trans-Clear",
+      "color_hex": "#FCFCFC",
+      "is_trans": true,
+      "quantity": 5,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "60602",
+      "name": "Glass for Window 1 x 2 x 3 Flat Front",
+      "color_id": 47,
+      "color_name": "Trans-Clear",
+      "color_hex": "#FCFCFC",
+      "is_trans": true,
+      "quantity": 2,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "60607",
+      "name": "Window 1 x 2 x 3 Pane Latticed with Thick Corner Tabs",
+      "color_id": 297,
+      "color_name": "Pearl Gold",
+      "color_hex": "#AA7F2E",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "60607",
+      "name": "Window 1 x 2 x 3 Pane Latticed with Thick Corner Tabs",
+      "color_id": 70,
+      "color_name": "Reddish Brown",
+      "color_hex": "#582A12",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "60608",
+      "name": "Window 1 x 2 x 3 Pane with Thick Corner Tabs",
+      "color_id": 14,
+      "color_name": "Yellow",
+      "color_hex": "#F2CD37",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "60621",
+      "name": "Door 1 x 4 x 6 Barred with Stud Handle",
+      "color_id": 71,
+      "color_name": "Light Bluish Gray",
+      "color_hex": "#A0A5A9",
+      "is_trans": false,
+      "quantity": 1,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "60623",
+      "name": "Door 1 x 4 x 6 with 4 Panes and Stud Handle",
+      "color_id": 14,
+      "color_name": "Yellow",
+      "color_hex": "#F2CD37",
+      "is_trans": false,
+      "quantity": 1,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "6081",
+      "name": "Brick Curved 2 x 4 x 1 1/3",
+      "color_id": 14,
+      "color_name": "Yellow",
+      "color_hex": "#F2CD37",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "6091",
+      "name": "Brick Curved 1 x 2 x 1 1/3 with Curved Top",
+      "color_id": 4,
+      "color_name": "Red",
+      "color_hex": "#C91A09",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "6091",
+      "name": "Brick Curved 1 x 2 x 1 1/3 with Curved Top",
+      "color_id": 19,
+      "color_name": "Tan",
+      "color_hex": "#E4CD9E",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "61252",
+      "name": "Plate Special 1 x 1 with Clip Horizontal [Thick Open O Clip]",
+      "color_id": 71,
+      "color_name": "Light Bluish Gray",
+      "color_hex": "#A0A5A9",
+      "is_trans": false,
+      "quantity": 1,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "6141",
+      "name": "Plate Round 1 x 1 with Solid Stud",
+      "color_id": 72,
+      "color_name": "Dark Bluish Gray",
+      "color_hex": "#6C6E68",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": [
+        1,
+        1,
+        1
+      ],
+      "category": "plate_round",
+      "solver_usable": true
+    },
+    {
+      "part_num": "6141",
+      "name": "Plate Round 1 x 1 with Solid Stud",
+      "color_id": 85,
+      "color_name": "Dark Purple",
+      "color_hex": "#3F3691",
+      "is_trans": false,
+      "quantity": 3,
+      "dims": [
+        1,
+        1,
+        1
+      ],
+      "category": "plate_round",
+      "solver_usable": true
+    },
+    {
+      "part_num": "6141",
+      "name": "Plate Round 1 x 1 with Solid Stud",
+      "color_id": 4,
+      "color_name": "Red",
+      "color_hex": "#C91A09",
+      "is_trans": false,
+      "quantity": 3,
+      "dims": [
+        1,
+        1,
+        1
+      ],
+      "category": "plate_round",
+      "solver_usable": true
+    },
+    {
+      "part_num": "6141",
+      "name": "Plate Round 1 x 1 with Solid Stud",
+      "color_id": 70,
+      "color_name": "Reddish Brown",
+      "color_hex": "#582A12",
+      "is_trans": false,
+      "quantity": 3,
+      "dims": [
+        1,
+        1,
+        1
+      ],
+      "category": "plate_round",
+      "solver_usable": true
+    },
+    {
+      "part_num": "6141",
+      "name": "Plate Round 1 x 1 with Solid Stud",
+      "color_id": 182,
+      "color_name": "Trans-Orange",
+      "color_hex": "#F08F1C",
+      "is_trans": true,
+      "quantity": 3,
+      "dims": [
+        1,
+        1,
+        1
+      ],
+      "category": "plate_round",
+      "solver_usable": true
+    },
+    {
+      "part_num": "6215",
+      "name": "Brick Curved 2 x 3",
+      "color_id": 15,
+      "color_name": "White",
+      "color_hex": "#FFFFFF",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "6223",
+      "name": "Brick 2 x 2 without Inside Ridges",
+      "color_id": 36,
+      "color_name": "Trans-Red",
+      "color_hex": "#C91A09",
+      "is_trans": true,
+      "quantity": 1,
+      "dims": [
+        2,
+        2,
+        3
+      ],
+      "category": "brick",
+      "solver_usable": true
+    },
+    {
+      "part_num": "6232",
+      "name": "Brick Special 2 x 2 with Pin and Axle Hole",
+      "color_id": 14,
+      "color_name": "Yellow",
+      "color_hex": "#F2CD37",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "76959",
+      "name": "Brick Sloped Inverted 45\u00b0 2 x 2 [Round Hollow Bottom Pin, Bar-sized Stud Holes]",
+      "color_id": 15,
+      "color_name": "White",
+      "color_hex": "#FFFFFF",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        2,
+        3
+      ],
+      "category": "slope_inv",
+      "solver_usable": false
+    },
+    {
+      "part_num": "85080",
+      "name": "Brick Round Corner 2 x 2 Macaroni with Stud Notch and Reinforced Underside [New Style]",
+      "color_id": 71,
+      "color_name": "Light Bluish Gray",
+      "color_hex": "#A0A5A9",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "85984",
+      "name": "Brick Sloped 30\u00b0 1 x 2 x 2/3",
+      "color_id": 0,
+      "color_name": "Black",
+      "color_hex": "#05131D",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": [
+        2,
+        1,
+        2
+      ],
+      "category": "slope_low",
+      "solver_usable": false
+    },
+    {
+      "part_num": "85984",
+      "name": "Brick Sloped 30\u00b0 1 x 2 x 2/3",
+      "color_id": 85,
+      "color_name": "Dark Purple",
+      "color_hex": "#3F3691",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        1,
+        2
+      ],
+      "category": "slope_low",
+      "solver_usable": false
+    },
+    {
+      "part_num": "85984",
+      "name": "Brick Sloped 30\u00b0 1 x 2 x 2/3",
+      "color_id": 2,
+      "color_name": "Green",
+      "color_hex": "#237841",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        1,
+        2
+      ],
+      "category": "slope_low",
+      "solver_usable": false
+    },
+    {
+      "part_num": "85984",
+      "name": "Brick Sloped 30\u00b0 1 x 2 x 2/3",
+      "color_id": 4,
+      "color_name": "Red",
+      "color_hex": "#C91A09",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        2,
+        1,
+        2
+      ],
+      "category": "slope_low",
+      "solver_usable": false
+    },
+    {
+      "part_num": "87079",
+      "name": "Tile 2 x 4 with Groove",
+      "color_id": 71,
+      "color_name": "Light Bluish Gray",
+      "color_hex": "#A0A5A9",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": [
+        4,
+        2,
+        1
+      ],
+      "category": "tile",
+      "solver_usable": false
+    },
+    {
+      "part_num": "87081",
+      "name": "Brick Round 4 x 4 Centre Hole",
+      "color_id": 0,
+      "color_name": "Black",
+      "color_hex": "#05131D",
+      "is_trans": false,
+      "quantity": 1,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "87544",
+      "name": "Panel 1 x 2 x 3 [Side Supports / Hollow Studs]",
+      "color_id": 47,
+      "color_name": "Trans-Clear",
+      "color_hex": "#FCFCFC",
+      "is_trans": true,
+      "quantity": 2,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "87697",
+      "name": "Tyre 21 x 12 with Offset Tread Small Wide and Center Band",
+      "color_id": 0,
+      "color_name": "Black",
+      "color_hex": "#05131D",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "90195",
+      "name": "Window 1 x 2 x 2 Castle",
+      "color_id": 71,
+      "color_name": "Light Bluish Gray",
+      "color_hex": "#A0A5A9",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "91405",
+      "name": "Plate 16 x 16",
+      "color_id": 10,
+      "color_name": "Bright Green",
+      "color_hex": "#4B9F4A",
+      "is_trans": false,
+      "quantity": 1,
+      "dims": [
+        16,
+        16,
+        1
+      ],
+      "category": "plate",
+      "solver_usable": false
+    },
+    {
+      "part_num": "92582",
+      "name": "Hinge Plate 2 x 2 Locking with 1 Finger on Top",
+      "color_id": 0,
+      "color_name": "Black",
+      "color_hex": "#05131D",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "93273",
+      "name": "Brick Curved 4 x 1 Double, No Studs",
+      "color_id": 14,
+      "color_name": "Yellow",
+      "color_hex": "#F2CD37",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "93273",
+      "name": "Brick Curved 4 x 1 Double, No Studs",
+      "color_id": 322,
+      "color_name": "Medium Azure",
+      "color_hex": "#36AEBF",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "96874",
+      "name": "Brick and Axle Separator v2.0",
+      "color_id": 25,
+      "color_name": "Orange",
+      "color_hex": "#FE8A18",
+      "is_trans": false,
+      "quantity": 1,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "98138pr0008",
+      "name": "Tile Round 1 x 1 with Offset Black Eye Print",
+      "color_id": 15,
+      "color_name": "White",
+      "color_hex": "#FFFFFF",
+      "is_trans": false,
+      "quantity": 4,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "98138pr0026",
+      "name": "Tile Round 1 x 1 with Black Eye Closed with Eyelashes Print",
+      "color_id": 15,
+      "color_name": "White",
+      "color_hex": "#FFFFFF",
+      "is_trans": false,
+      "quantity": 3,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "98262",
+      "name": "Plant, Flower 2 x 2 - Round [Solid Stud]",
+      "color_id": 14,
+      "color_name": "Yellow",
+      "color_hex": "#F2CD37",
+      "is_trans": false,
+      "quantity": 2,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    },
+    {
+      "part_num": "99206",
+      "name": "Plate Special 2 x 2 x 2/3 with Two Studs On Side and Two Raised [Solid Anti-stud]",
+      "color_id": 71,
+      "color_name": "Light Bluish Gray",
+      "color_hex": "#A0A5A9",
+      "is_trans": false,
+      "quantity": 1,
+      "dims": null,
+      "category": "specialty",
+      "solver_usable": false
+    }
+  ]
+}
